@@ -1,0 +1,26 @@
+{
+  "n": 240,
+  "reader_correct": 1492,
+  "reader_total": 1630,
+  "methods": {
+    "direct": {
+      "reader_matches_human_label": 158,
+      "reader_marks_repair": 72
+    },
+    "text": {
+      "reader_matches_human_label": 155,
+      "reader_marks_repair": 29,
+      "reader_matches_selection": 169
+    },
+    "lm": {
+      "reader_matches_human_label": 146,
+      "reader_marks_repair": 21,
+      "reader_matches_selection": 152
+    },
+    "dm": {
+      "reader_matches_human_label": 154,
+      "reader_marks_repair": 26,
+      "reader_matches_selection": 194
+    }
+  }
+}

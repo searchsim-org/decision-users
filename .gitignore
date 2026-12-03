@@ -5,11 +5,15 @@
 !/studies/*/README.md
 !/summarize.py
 !/studies/*/results.json
-!/studies/02-memory/replay.py
-!/studies/05-diagnosis/label_budget.json
-!/studies/05-diagnosis/transfer.json
+!/studies/04-memory/replay.py
+!/studies/03-diagnosis/label_budget.json
+!/studies/03-diagnosis/transfer.json
 
 /paper/
 *.tex
 *.bib
 *.pdf
+!/studies/01-forecast/supervision.json
+!/studies/01-forecast/order.json
+!/studies/02-realization/replies.json
+!/studies/02-realization/restatement.json

@@ -1,0 +1,29 @@
+{
+  "n": 128,
+  "annotated": 6,
+  "literal": 18,
+  "selected": 12,
+  "annotated_hits": 0,
+  "written_when_selected": 3,
+  "written_when_omitted": 14,
+  "assistant": {
+    "human": {
+      "coverage": 128,
+      "observed_mentions": 29,
+      "generated_mentions": 40,
+      "both": 17
+    },
+    "direct": {
+      "coverage": 128,
+      "observed_mentions": 29,
+      "generated_mentions": 34,
+      "both": 12
+    },
+    "dm": {
+      "coverage": 128,
+      "observed_mentions": 29,
+      "generated_mentions": 31,
+      "both": 11
+    }
+  }
+}

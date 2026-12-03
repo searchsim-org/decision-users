@@ -1,14 +1,19 @@
 # Decision models for conversational user simulation
 
-When does it help to let a separate model choose what a simulated user does next? We compare its choices with recorded behavior and follow those choices through to the assistant. The preferred model can depend on the use. In appointment scheduling, the model with the better of two frozen forecasts found fewer rejections under a fixed inspection budget.
+A simulator can write a reply directly or choose a user action first. We compare those choices with recorded behavior, check what the writer says, and measure what the assistant does next.
 
-1. [Forecasting a user’s next move](studies/01-forecast/)
-2. [Remembering what still matters](studies/02-memory/)
-3. [Expressing a decision](studies/03-realization/)
-4. [Deciding when to stop](studies/04-stopping/)
-5. [Finding exchanges worth inspecting](studies/05-diagnosis/)
-6. [Learning when to ask for clarification](studies/06-learning/) (proposed)
+| Study | Main result |
+|---|---|
+| [1. Predicting the next move](studies/01-forecast/) | On MATCH, Jebadiah predicted 67% of replies correctly, Qwen 55%, and a supervised text classifier 77%. |
+| [2. Expressing the choice](studies/02-realization/) | The reader recognized Jebadiah's choice in 194 of 240 replies. Only 154 matched the recorded human category. |
+| [3. Finding likely rejections](studies/03-diagnosis/) | Choosing among complete replies helped Jebadiah find two more cases in 165 inspections. |
+| [4. Remembering offers](studies/04-memory/) | Knowing who still backed an offer helped more than retaining its full history. |
+| [5. Timing the last turn](studies/05-stopping/) | A classifier using the latest exchange missed 324 of 481 recorded endings. |
 
-The studies are exploratory. Each uses the observations needed for its question. Scores across datasets measure different things.
+[6. Choosing what to say before writing it](studies/06-architecture/) shows how to test a cheaper alternative to drafting every reply.
 
-Run `python3 summarize.py` to read the released aggregate results. Study 2 also includes a replay from the original data. The other summaries start from aggregate measurements. Conversation records and model weights are outside this release.
+## Run the analyses
+
+Run `python3 summarize.py` with Python 3.9 or later to read the aggregate measurements. The [bargaining replay](studies/04-memory/) also runs from the original data. Dialogue records and model weights stay outside this repository.
+
+The studies use different tasks and supervision. Compare methods within each study.

@@ -15,13 +15,33 @@ def main():
     for key in ("prior", "text", "lm", "dm"):
         print(key, round(forecasts[key]["brier"], 3))
 
-    offers = read("02-memory")
-    print("\n2. Exact proposal selections")
-    for key, row in offers["outcomes"].items():
-        print(key, row["exact_offer_id"], "/", offers["offers"])
-
-    moves = read("03-realization")
-    print("\n3. Exact plans and exact board updates")
+    for task, row in read("01-forecast", "order").items():
+        print(
+            task, "order changes (Qwen, Jebadiah)", row["lm"], row["dm"], "of", row["n"]
+        )
+    for size, row in read("01-forecast", "supervision").items():
+        print(
+            size,
+            "text, +Jebadiah, +Qwen",
+            *[round(row[k]["brier"], 4) for k in ("text", "dm", "lm")],
+        )
+    replies = read("02-realization", "replies")
+    print("\n2. Reader agreement with selection and human label, out of", replies["n"])
+    for key, row in replies["methods"].items():
+        print(
+            key,
+            row.get("reader_matches_selection", "n/a"),
+            row["reader_matches_human_label"],
+        )
+    facts = read("02-realization", "restatement")
+    print(
+        "Restatements written when selected",
+        facts["written_when_selected"],
+        "/",
+        facts["selected"],
+    )
+    moves = read("02-realization")
+    print("\nExact plans and exact board updates")
     for key in ("latest_bundle", "fitted", "strands"):
         row = moves["interaction"][key]
         print(
@@ -32,13 +52,8 @@ def main():
             row["assigned"],
         )
 
-    stops = read("04-stopping")
-    print("\n4. Stop probability error, averaged over tasks")
-    for key, row in stops["metrics"].items():
-        print(key, round(row["task_macro_brier"], 4))
-
-    data = read("05-diagnosis")
-    print("\n5. Rejections or repairs found per inspection budget")
+    data = read("03-diagnosis")
+    print("\n3. Rejections or repairs found per inspection budget")
     for key in ("lm", "dm", "ground_lm", "ground_dm", "student_human"):
         hits = []
         for rate in ("0.05", "0.1", "0.2"):
@@ -52,7 +67,15 @@ def main():
     print(
         f"Candidate construction and selection / direct generation time: {ratio:.1f}x"
     )
-    print("\n6. Assistant training is prospective.")
+    offers = read("04-memory")
+    print("\n4. Exact proposal selections")
+    for key, row in offers["outcomes"].items():
+        print(key, row["exact_offer_id"], "/", offers["offers"])
+
+    stops = read("05-stopping")
+    print("\n5. Stop probability error, averaged over tasks")
+    for key, row in stops["metrics"].items():
+        print(key, round(row["task_macro_brier"], 4))
 
 
 if __name__ == "__main__":
