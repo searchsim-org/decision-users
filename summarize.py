@@ -54,7 +54,12 @@ def main():
 
     data = read("03-diagnosis")
     print("\n3. Rejections or repairs found per inspection budget")
-    for key in ("lm", "dm", "ground_lm", "ground_dm", "student_human"):
+    print(
+        "Expected random hits in 165 inspections",
+        round(data["assigned"]["expected_random_hits"], 2),
+    )
+    print("Jebadiah order changes", data["dm_order_flips"], "of", data["valid"])
+    for key in ("direct_reader", "lm", "dm", "ground_lm", "ground_dm", "student_human"):
         hits = []
         for rate in ("0.05", "0.1", "0.2"):
             slots, found = data["assigned"][key][rate]
@@ -67,6 +72,13 @@ def main():
     print(
         f"Candidate construction and selection / direct generation time: {ratio:.1f}x"
     )
+    budgets = read("03-diagnosis", "label_budget")
+    print("Mean labeled examples, human-only hits, hits with predictor")
+    for row in read("03-diagnosis", "transfer"):
+        examples, baseline = budgets[str(row["groups"])]["mean"]
+        if abs(baseline - row["means"][0]) > 1e-8:
+            raise ValueError("Training subsets disagree")
+        print(round(examples), *row["means"])
     offers = read("04-memory")
     print("\n4. Exact proposal selections")
     for key, row in offers["outcomes"].items():
