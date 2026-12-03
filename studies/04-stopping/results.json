@@ -1,0 +1,60 @@
+{
+  "counts": {
+    "assigned": 4932,
+    "task_groups": 165,
+    "sessions": 481,
+    "stops": 481
+  },
+  "metrics": {
+    "tail": {
+      "task_macro_brier": 0.07398944937845646,
+      "task_macro_log_loss": 0.2547442810866506,
+      "average_precision": 0.5708154705185375,
+      "delta_brier_vs_recent": -0.0016373721297769893,
+      "paired_task_bootstrap_95": [
+        -0.0033440075300168164,
+        0.0001610274561914193
+      ]
+    },
+    "recent": {
+      "task_macro_brier": 0.07562682150823347,
+      "task_macro_log_loss": 0.2565458648792619,
+      "average_precision": 0.5191130552958891,
+      "delta_brier_vs_recent": 0.0,
+      "paired_task_bootstrap_95": [
+        0.0,
+        0.0
+      ]
+    },
+    "digest": {
+      "task_macro_brier": 0.07793403013886423,
+      "task_macro_log_loss": 0.26544623166877335,
+      "average_precision": 0.5100803207188007,
+      "delta_brier_vs_recent": 0.002307208630630762,
+      "paired_task_bootstrap_95": [
+        0.0013042774456173865,
+        0.0033249562080233325
+      ]
+    },
+    "state": {
+      "task_macro_brier": 0.0785793785266653,
+      "task_macro_log_loss": 0.26852211078548355,
+      "average_precision": 0.5070215416087389,
+      "delta_brier_vs_recent": 0.002952557018431856,
+      "paired_task_bootstrap_95": [
+        0.0013583810443926632,
+        0.004572694601054314
+      ]
+    },
+    "prevalence": {
+      "task_macro_brier": 0.09744953432952456,
+      "task_macro_log_loss": 0.3457183613161287,
+      "average_precision": 0.09622008672088841,
+      "delta_brier_vs_recent": 0.021822712821291106,
+      "paired_task_bootstrap_95": [
+        0.019605366172699118,
+        0.024099383233325344
+      ]
+    }
+  }
+}

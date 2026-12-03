@@ -1,0 +1,15 @@
+*
+!*/
+!.gitignore
+!/README.md
+!/studies/*/README.md
+!/summarize.py
+!/studies/*/results.json
+!/studies/02-memory/replay.py
+!/studies/05-diagnosis/label_budget.json
+!/studies/05-diagnosis/transfer.json
+
+/paper/
+*.tex
+*.bib
+*.pdf

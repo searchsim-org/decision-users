@@ -1,0 +1,58 @@
+{
+  "offers": 925,
+  "groups": 236,
+  "independent_blocks": 24,
+  "nonlatest": 448,
+  "nonlatest_with_changed_terms": 328,
+  "chosen_offer_remained_selected_at_end": 662,
+  "outcomes": {
+    "latest_offer": {
+      "exact_offer_id": 477,
+      "exact_coalition_and_terms": 597,
+      "block_macro_accuracy": 0.5229408602403488
+    },
+    "highest_own_allocation": {
+      "exact_offer_id": 341,
+      "exact_coalition_and_terms": 454,
+      "block_macro_accuracy": 0.38397364794564287
+    },
+    "recency_only_probabilities": {
+      "exact_offer_id": 468,
+      "exact_coalition_and_terms": 596,
+      "block_macro_accuracy": 0.5106372104366989,
+      "brier": 0.5517377853131636,
+      "log_loss": 0.9418023382567616
+    },
+    "terms_and_recency": {
+      "exact_offer_id": 518,
+      "exact_coalition_and_terms": 633,
+      "block_macro_accuracy": 0.5607806052213585,
+      "brier": 0.5388243236259999,
+      "log_loss": 0.9175919973974724
+    },
+    "current_endorsements": {
+      "exact_offer_id": 674,
+      "exact_coalition_and_terms": 710,
+      "block_macro_accuracy": 0.7454520011170921,
+      "brier": 0.3576687457452226,
+      "log_loss": 0.6333764579623108,
+      "log_loss_delta_vs_terms": -0.2842155394351617,
+      "paired_block_bootstrap_95": [
+        -0.32431819808085294,
+        -0.2428366348629395
+      ]
+    },
+    "past_versions_and_endorsements": {
+      "exact_offer_id": 676,
+      "exact_coalition_and_terms": 712,
+      "block_macro_accuracy": 0.7487712513113424,
+      "brier": 0.3572453483774803,
+      "log_loss": 0.633496026385633,
+      "log_loss_delta_vs_terms": -0.2840959710118396,
+      "paired_block_bootstrap_95": [
+        -0.32579729274565866,
+        -0.24094495739291785
+      ]
+    }
+  }
+}
