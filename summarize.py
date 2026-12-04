@@ -11,7 +11,7 @@ def read(study, name="results"):
 
 def main():
     forecasts = read("01-forecast")
-    print("1. Four-class probability error (lower is better)")
+    print("Four-class probability error (lower is better)")
     for key in ("prior", "text", "lm", "dm"):
         print(key, round(forecasts[key]["brier"], 3))
 
@@ -25,22 +25,22 @@ def main():
             "text, +Jebadiah, +Qwen",
             *[round(row[k]["brier"], 4) for k in ("text", "dm", "lm")],
         )
-    replies = read("02-realization", "replies")
-    print("\n2. Reader agreement with selection and human label, out of", replies["n"])
+    replies = read("05-realization", "replies")
+    print("\nReader agreement with selection and human label, out of", replies["n"])
     for key, row in replies["methods"].items():
         print(
             key,
             row.get("reader_matches_selection", "n/a"),
             row["reader_matches_human_label"],
         )
-    facts = read("02-realization", "restatement")
+    facts = read("05-realization", "restatement")
     print(
         "Restatements written when selected",
         facts["written_when_selected"],
         "/",
         facts["selected"],
     )
-    moves = read("02-realization")
+    moves = read("05-realization")
     print("\nExact plans and exact board updates")
     for key in ("latest_bundle", "fitted", "strands"):
         row = moves["interaction"][key]
@@ -52,8 +52,8 @@ def main():
             row["assigned"],
         )
 
-    data = read("03-diagnosis")
-    print("\n3. Rejections or repairs found per inspection budget")
+    data = read("08-diagnosis")
+    print("\nRejections or repairs found per inspection budget")
     print(
         "Expected random hits in 165 inspections",
         round(data["assigned"]["expected_random_hits"], 2),
@@ -72,20 +72,20 @@ def main():
     print(
         f"Candidate construction and selection / direct generation time: {ratio:.1f}x"
     )
-    budgets = read("03-diagnosis", "label_budget")
+    budgets = read("08-diagnosis", "label_budget")
     print("Mean labeled examples, human-only hits, hits with predictor")
-    for row in read("03-diagnosis", "transfer"):
+    for row in read("08-diagnosis", "transfer"):
         examples, baseline = budgets[str(row["groups"])]["mean"]
         if abs(baseline - row["means"][0]) > 1e-8:
             raise ValueError("Training subsets disagree")
         print(round(examples), *row["means"])
-    offers = read("04-memory")
-    print("\n4. Exact proposal selections")
+    offers = read("03-memory")
+    print("\nExact proposal selections")
     for key, row in offers["outcomes"].items():
         print(key, row["exact_offer_id"], "/", offers["offers"])
 
-    stops = read("05-stopping")
-    print("\n5. Stop probability error, averaged over tasks")
+    stops = read("06-stopping")
+    print("\nStop probability error, averaged over tasks")
     for key, row in stops["metrics"].items():
         print(key, round(row["task_macro_brier"], 4))
 

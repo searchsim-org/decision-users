@@ -7,4 +7,4 @@ The [human study](https://arxiv.org/abs/2603.11245) separates explicit stops fro
 | Latest exchange | 45 | 112 | 324 |
 | Recent history, up to 160 words | 41 | 95 | 345 |
 
-A separate replay covered 60 tasks in each of two simulator frameworks. The policies agreed throughout 85 episodes. The selector stopped first once and chose to continue in 34. None of those 34 cases supports a comparison of meaningful continuation. We exclude live rewards from the quality comparison.
+[Live comparison across two simulator frameworks](live.md)

@@ -1,6 +1,6 @@
 # Choosing what to say before writing it
 
-Writing every option was costly in [appointment scheduling](../03-diagnosis/). Giving the writer only an action label sometimes lost the relevant value in [MultiWOZ](../02-realization/). The design below puts the facts in each option and writes one reply. The full loop has yet to be evaluated.
+Writing every option was costly in [appointment scheduling](../../08-diagnosis/). Giving the writer only an action label sometimes lost the relevant value in [MultiWOZ](../). The design below puts the facts in each option and writes one reply. The full loop has yet to be evaluated.
 
 ```mermaid
 flowchart TD

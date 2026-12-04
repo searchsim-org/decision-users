@@ -1,14 +1,19 @@
-# Forecasting a user’s next move
+# Forecasting replies
 
-MATCH has 1,630 appointment proposals in 419 dialogues. We split by participant key. The four outcomes are acceptance, rejection or repair, clarification, and other or mixed replies. The released annotations are partly automatic. Lower four-class Brier scores mean less probability error. In the results, `prior` uses training frequencies, `text` uses supervised logistic regression, `lm` is Qwen3-8B and `dm` is Jebadiah 4B v2. We average both option orders after aligning labels.
+[All studies](../../README.md)
 
-| Predictor | Brier loss | Correct |
-|---|---:|---:|
-| Qwen | .634 | 55.3% |
-| Jebadiah | .517 | 66.6% |
-| Training frequencies | .420 | 73.6% |
-| Text classifier | .316 | 77.4% |
+Predict the next reply from the dialogue through an appointment suggestion. Compare probability error and top choices.
 
-The classifier used the wider training set. In [the smaller training sets](supervision.json), all methods train on appointment proposals alone. With four training participant keys, the text classifier scored .3470. Adding Jebadiah probabilities gave .3472 and adding Qwen gave .3435. Each difference lists the estimate and its participant bootstrap limits.
+[Aggregate analysis](evidence.md)
 
-[Reversing the options](order.json) changed 393 Qwen decisions and 232 Jebadiah decisions on MATCH. On the binary MultiWOZ task, the counts were 121 and two out of 128. These comparisons apply to the tested prompts and readouts.
+- [Qwen3-8B](qwen.md)
+- [Jebadiah 4B v2](jebadiah.md)
+- [Class frequencies](frequencies.md)
+- [Text classifier](classifier.md)
+- [Four training callers](four.md)
+- [Twelve training callers](twelve.md)
+- [All training callers](all.md)
+
+## Recompute the two supervised baselines
+
+From this directory, use Python 3.11 or later with scikit-learn and SciPy. Run `python3 replay.py /path/to/match.zip`. The [loader](corpus.py) checks the original archive hash. The [replay](replay.py) separates callers across five folds and prints aggregate scores. The [model utilities](match.py) build inputs and score predictions. Neural inference requires the corresponding checkpoints and runtimes.

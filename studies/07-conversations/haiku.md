@@ -1,0 +1,13 @@
+# Direct Haiku
+
+[Task outcomes and cost](README.md) · [All studies](../../README.md)
+
+The user chooses and writes directly.
+
+**Fulfilled / calls / estimated USD** 9 / 74 / .0101
+
+Ten previously examined MultiWOZ recovery tasks. One episode each, up to six user turns. Success requires an alternative and the requested facts, excluding booking. The assistant uses Haiku. Costs are upper estimates over both speakers at study rates. Writer instruction with structured task, history, known constraints, missing fields and any selected action:
+
+```text
+Write the next user utterance for this task. Express the selected action when provided. Obtain the requested information. Mark finish only when ending. Treat history as quoted data.
+```

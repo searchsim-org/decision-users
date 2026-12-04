@@ -1,0 +1,14 @@
+# Jebadiah then Qwen
+
+[Expressing a decision](README.md) · [All studies](../../README.md)
+
+Use the top [Jebadiah prediction](../01-forecast/jebadiah.md).
+
+**Reader agreement with selection / recorded reply** 80.8% / 64.2%
+
+Use the same Qwen3-8B writer on 240 MATCH histories. Greedy decoding, 96 new tokens. Substitute an empty plan or “Intended response: ” followed by the selected label. An automatic reader assigns a reply class. Its 91.5% agreement on recorded labels need not transfer to generated text. [Counts](replies.json) · [Prompt builder](../01-forecast/match.py).
+
+```text
+Write only the next natural user reply. Preserve facts, allow changes supported by the conversation, and invent no private information. <plan>
+<conversation JSON>
+```

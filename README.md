@@ -1,21 +1,28 @@
 # Decision models for conversational user simulation
 
-A simulator can write a reply directly or choose a user action first. We compare those choices with recorded behavior, check what the writer says, and measure what the assistant does next.
+Where does a separate decision model help a simulated user? Choose a study below for its inputs, comparisons and measurements.
 
-| Study | Main result |
-|---|---|
-| [1. Predicting the next move](studies/01-forecast/) | On MATCH, Jebadiah predicted 67% of replies correctly, Qwen 55%, and a supervised text classifier 77%. |
-| [2. Expressing the choice](studies/02-realization/) | The reader recognized Jebadiah's choice in 194 of 240 replies. Only 154 matched the recorded human category. |
-| [3. Finding likely rejections](studies/03-diagnosis/) | Complete replies helped Jebadiah at the smallest inspection budget and hurt at the largest. Adding its predictions did not help the supervised classifier on average. |
-| [4. Remembering offers](studies/04-memory/) | Knowing who still backed an offer helped more than retaining its full history. |
-| [5. Timing the last turn](studies/05-stopping/) | A classifier using the latest exchange missed 324 of 481 recorded endings. |
+[Start with the Qwen prompt](studies/01-forecast/qwen.md) · [Browse by purpose](comparisons.md) · [Browse by dataset](datasets.md) · [Browse by model](models.md)
 
-[6. Choosing what to say before writing it](studies/06-architecture/) shows how to test a cheaper alternative to drafting every reply.
+## Reproducing human behavior
 
-The live stopping comparison could not establish conversational fidelity or total savings. Whether simulators help train assistants to clarify remains open.
+- [1. Forecasting replies](studies/01-forecast/) — Predict the next reply from the dialogue through an appointment suggestion. Compare probability error and top choices.
+- [2. Designing the choice](studies/02-questions/) — Vary the question, label order and calibration. Keep the observed history fixed within each comparison.
+- [3. Remembering preferences](studies/03-memory/) — Test whether past choices, current support or earlier disclosures help predict the next action.
+- [4. Variation across replies](studies/04-variation/) — Compare how often a reply occurs with whether it occurs on the same turns as in human conversations.
 
-## Run the analyses
+## Improving conversations
 
-Run `python3 summarize.py` with Python 3.9 or later to read the aggregate measurements. The [bargaining replay](studies/04-memory/) also runs from the original data. Dialogue records and model weights stay outside this repository.
+- [5. Expressing a decision](studies/05-realization/) — Separate the intended action, the words produced and the partner’s response.
+- [6. Stopping](studies/06-stopping/) — Compare forecasts at recorded turns, then give the model control in live conversations.
+- [7. Task outcomes and cost](studies/07-conversations/) — Track fulfillment, endings and costs on shared tasks. The ten recovery tasks and the larger travel sample use different success criteria.
 
-The studies use different tasks and supervision. Compare methods within each study.
+## Using simulated conversations
+
+- [8. Reviewing and training assistants](studies/08-diagnosis/) — Rank exchanges for inspection. Assistant ranking and clarification training remain research questions.
+
+## Working with the results
+
+Run `python3 summarize.py` to inspect the released aggregates. The [MATCH utilities](studies/01-forecast/match.py) build the model inputs and score probabilities. The [bargaining replay](studies/03-memory/evidence.md) recomputes choices from the original release.
+
+Study pages document individual comparisons. Only the analyses with linked code can be run here. Obtain source data and model weights separately from their publishers. No participant histories are distributed.
