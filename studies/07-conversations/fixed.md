@@ -1,5 +1,7 @@
 # Constant request rate
 
+[Inputs, instructions and outcomes for the 60-goal comparison](interaction.md)
+
 [Task outcomes and cost](README.md) · [All studies](../../README.md)
 
 Ask with probability .581 at eligible turns, independent of context.

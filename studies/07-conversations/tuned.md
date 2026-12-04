@@ -1,5 +1,7 @@
 # Strands Decider 2B
 
+[Inputs, instructions and outcomes for the 60-goal comparison](interaction.md)
+
 [Task outcomes and cost](README.md) · [All studies](../../README.md)
 
 Tune on 256 dialogues, calibrate on 35. Sample the request from the adjusted probability given the domain and recent dialogue.

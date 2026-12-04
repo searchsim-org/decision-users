@@ -1,5 +1,7 @@
 # Order sensitivity on MATCH
 
+[Both option orders and their scores on the same exchange](../01-forecast/examples/2.md#predicting-the-reply)
+
 [Designing the choice](README.md) · [All studies](../../README.md)
 
 1,630 turns. [Exact instructions and options](../01-forecast/qwen.md).

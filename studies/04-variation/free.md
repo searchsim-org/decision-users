@@ -1,5 +1,7 @@
 # Free reply
 
+[The same question with three generated replies](example.md)
+
 [Variation across replies](README.md) · [All studies](../../README.md)
 
 Omit the plan entirely.
@@ -10,9 +12,6 @@ Qwen3.5-2B writes one reply per turn. Provide visible history, the latest questi
 
 ```text
 Continue the conversation as the human user. Write one brief natural reply in English. Answer the latest message directly. Use only supported personal or task details. Return only what the human user would say.
-
-Optional opening instructions (use one):
-Begin with something other than an explicit yes or no. Then continue naturally.
-Begin with an explicit affirmative marker such as Yes. Then continue naturally.
-Begin with an explicit negative marker such as No. Then continue naturally.
 ```
+
+The user message contains the conversation, latest question and any available goal detail. No opening instruction is sent.

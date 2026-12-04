@@ -1,5 +1,7 @@
 # Class frequencies
 
+[Exact Qwen prompts](examples/11.md#exact-qwen-prompts) · [Conversation, scores and generated replies](examples/11.md) · [Inspect any of the 1,630 inputs](examples/README.md)
+
 [Forecasting replies](README.md) · [All studies](../../README.md)
 
 No prompt. In each training fold, add one count per class. Divide by the number of training turns plus four. Use that distribution for every held-out turn.

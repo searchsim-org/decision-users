@@ -1,4 +1,6 @@
-# Qwen scores utterances
+# Qwen scores candidates
+
+[Generated candidates, copied labels and inspection results](alternatives.md)
 
 [Reviewing and training assistants](README.md) · [All studies](../../README.md)
 

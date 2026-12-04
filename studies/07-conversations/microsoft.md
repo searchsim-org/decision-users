@@ -1,5 +1,7 @@
 # Microsoft Decision-1.1
 
+[Inputs, instructions and outcomes for the 60-goal comparison](interaction.md)
+
 [Task outcomes and cost](README.md) · [All studies](../../README.md)
 
 Use the same history, binary question and sampling procedure as Jev with a separately fitted adjustment.

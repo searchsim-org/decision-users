@@ -1,5 +1,7 @@
 # Variation across replies
 
+[The same question with three generated replies](example.md)
+
 [All studies](../../README.md)
 
 Compare how often a reply occurs with whether it occurs on the same turns as in human conversations.

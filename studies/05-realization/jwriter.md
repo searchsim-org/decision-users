@@ -1,5 +1,7 @@
 # Jebadiah then Qwen
 
+[Four replies from the same writer](../01-forecast/examples/11.md#generating-a-reply) · [Generated user and assistant turns](exchange.md)
+
 [Expressing a decision](README.md) · [All studies](../../README.md)
 
 Use the top [Jebadiah prediction](../01-forecast/jebadiah.md). When both selectors chose the same action, the shared writer returned identical text on all 157 such turns. Jebadiah chose acceptance or confirmation 214 times and Qwen 152 times. The reader recognized 189 of those 214 choices but only two of the 11 objections Jebadiah selected.

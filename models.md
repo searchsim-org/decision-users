@@ -9,7 +9,7 @@
 - [Order sensitivity on MultiWOZ](studies/02-questions/repeat.md)
 - [Jebadiah then Qwen](studies/05-realization/jwriter.md)
 - [Jebadiah scores classes](studies/08-diagnosis/jclass.md)
-- [Jebadiah scores utterances](studies/08-diagnosis/jreply.md)
+- [Jebadiah scores candidates](studies/08-diagnosis/jreply.md)
 - [4B v2 released](studies/06-stopping/base4.md)
 - [4B v2 tuned](studies/06-stopping/tuned4.md)
 - [Live stopping](studies/06-stopping/live.md)
@@ -48,7 +48,7 @@
 - [Qwen then Qwen](studies/05-realization/qwriter.md)
 - [Qwen3-8B](studies/06-stopping/qstop.md)
 - [Qwen scores classes](studies/08-diagnosis/qclass.md)
-- [Qwen scores utterances](studies/08-diagnosis/qreply.md)
+- [Qwen scores candidates](studies/08-diagnosis/qreply.md)
 - [Live stopping](studies/06-stopping/live.md)
 
 ## Qwen two billion

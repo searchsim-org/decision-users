@@ -1,5 +1,7 @@
 # Reviewing and training assistants
 
+[Generated candidates, copied labels and inspection results](alternatives.md)
+
 [All studies](../../README.md)
 
 Find objections and compare how frequently they occur under different assistant strategies.
@@ -8,9 +10,9 @@ Find objections and compare how frequently they occur under different assistant 
 
 - [Read a direct reply](reader.md)
 - [Qwen scores classes](qclass.md)
-- [Qwen scores utterances](qreply.md)
+- [Qwen scores candidates](qreply.md)
 - [Jebadiah scores classes](jclass.md)
-- [Jebadiah scores utterances](jreply.md)
+- [Jebadiah scores candidates](jreply.md)
 - [Supervised objection score](trained.md)
 - [About 35 labels](small.md)
 - [About 70 labels](medium.md)

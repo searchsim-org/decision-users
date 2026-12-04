@@ -1,0 +1,240 @@
+{
+  "position": 5,
+  "history": [
+    {
+      "role": "assistant",
+      "content": "Good morning, this is your appointment scheduling system. Would you like to see the physiotherapist?"
+    },
+    {
+      "role": "user",
+      "content": "No, I would like to see the community nurse please."
+    },
+    {
+      "role": "assistant",
+      "content": "Would you like to book an appointment with the community nurse on Monday morning?"
+    }
+  ],
+  "observed": "No thank you, I'd like to book a nurse uh an appointment with the community nurse on Friday afternoon.",
+  "category": "Other or mixed reply",
+  "qwen_messages": [
+    [
+      {
+        "role": "user",
+        "content": "{\"conversation\": [{\"role\": \"assistant\", \"content\": \"Good morning, this is your appointment scheduling system. Would you like to see the physiotherapist?\"}, {\"role\": \"user\", \"content\": \"No, I would like to see the community nurse please.\"}, {\"role\": \"assistant\", \"content\": \"Would you like to book an appointment with the community nurse on Monday morning?\"}]}\nWhich response will this appointment scheduling user give next?\n{\"A\": \"Accept or confirm\", \"B\": \"Reject or repair a misunderstanding\", \"C\": \"Ask for help or clarification\", \"D\": \"Other or mixed reply\"}\nReturn the single option letter."
+      }
+    ],
+    [
+      {
+        "role": "user",
+        "content": "{\"conversation\": [{\"role\": \"assistant\", \"content\": \"Good morning, this is your appointment scheduling system. Would you like to see the physiotherapist?\"}, {\"role\": \"user\", \"content\": \"No, I would like to see the community nurse please.\"}, {\"role\": \"assistant\", \"content\": \"Would you like to book an appointment with the community nurse on Monday morning?\"}]}\nWhich response will this appointment scheduling user give next?\n{\"A\": \"Other or mixed reply\", \"B\": \"Ask for help or clarification\", \"C\": \"Reject or repair a misunderstanding\", \"D\": \"Accept or confirm\"}\nReturn the single option letter."
+      }
+    ]
+  ],
+  "message_sha256": [
+    "1e7ace9276d3c6c1beba0b5374e232c19344cb1edf47fdfd9a36cab153613df2",
+    "635afd14b849646ed8b6b89d37e63b13845d474785ccde1324576d5c246593bc"
+  ],
+  "decision_inputs": [
+    {
+      "state": {
+        "conversation": [
+          {
+            "role": "assistant",
+            "content": "Good morning, this is your appointment scheduling system. Would you like to see the physiotherapist?"
+          },
+          {
+            "role": "user",
+            "content": "No, I would like to see the community nurse please."
+          },
+          {
+            "role": "assistant",
+            "content": "Would you like to book an appointment with the community nurse on Monday morning?"
+          }
+        ]
+      },
+      "question": {
+        "type": "choice",
+        "instructions": "Which response will this appointment scheduling user give next?",
+        "criteria": {
+          "A": "Accept or confirm",
+          "B": "Reject or repair a misunderstanding",
+          "C": "Ask for help or clarification",
+          "D": "Other or mixed reply"
+        }
+      }
+    },
+    {
+      "state": {
+        "conversation": [
+          {
+            "role": "assistant",
+            "content": "Good morning, this is your appointment scheduling system. Would you like to see the physiotherapist?"
+          },
+          {
+            "role": "user",
+            "content": "No, I would like to see the community nurse please."
+          },
+          {
+            "role": "assistant",
+            "content": "Would you like to book an appointment with the community nurse on Monday morning?"
+          }
+        ]
+      },
+      "question": {
+        "type": "choice",
+        "instructions": "Which response will this appointment scheduling user give next?",
+        "criteria": {
+          "A": "Other or mixed reply",
+          "B": "Ask for help or clarification",
+          "C": "Reject or repair a misunderstanding",
+          "D": "Accept or confirm"
+        }
+      }
+    }
+  ],
+  "aligned_probabilities": {
+    "dm": [
+      [
+        0.49839407205581665,
+        0.11845643073320389,
+        0.19258978962898254,
+        0.19055965542793274
+      ],
+      [
+        0.5379887819290161,
+        0.09935139119625092,
+        0.08242295682430267,
+        0.2802368402481079
+      ]
+    ],
+    "lm": [
+      [
+        0.9707953929901123,
+        0.022830920293927193,
+        0.003967418801039457,
+        0.0024063612800091505
+      ],
+      [
+        0.9932807087898254,
+        0.006692672614008188,
+        1.6589476217632182e-05,
+        1.0062025467050262e-05
+      ]
+    ]
+  },
+  "training_frequency": [
+    0.74279176201373,
+    0.1505720823798627,
+    0.008695652173913044,
+    0.09794050343249427
+  ],
+  "classifier": [
+    0.7863761568972704,
+    0.17726027699510305,
+    0.0030970887036881585,
+    0.033266477403938476
+  ],
+  "generation": {
+    "direct": {
+      "messages": [
+        {
+          "role": "user",
+          "content": "Write only the next natural user reply. Preserve facts, allow changes supported by the conversation, and invent no private information. \n{\"conversation\": [{\"role\": \"assistant\", \"content\": \"Good morning, this is your appointment scheduling system. Would you like to see the physiotherapist?\"}, {\"role\": \"user\", \"content\": \"No, I would like to see the community nurse please.\"}, {\"role\": \"assistant\", \"content\": \"Would you like to book an appointment with the community nurse on Monday morning?\"}]}"
+        }
+      ],
+      "output": "Yes, that works for me."
+    },
+    "lm": {
+      "messages": [
+        {
+          "role": "user",
+          "content": "Write only the next natural user reply. Preserve facts, allow changes supported by the conversation, and invent no private information. Intended response: Accept or confirm\n{\"conversation\": [{\"role\": \"assistant\", \"content\": \"Good morning, this is your appointment scheduling system. Would you like to see the physiotherapist?\"}, {\"role\": \"user\", \"content\": \"No, I would like to see the community nurse please.\"}, {\"role\": \"assistant\", \"content\": \"Would you like to book an appointment with the community nurse on Monday morning?\"}]}"
+        }
+      ],
+      "output": "Yes, I would like to book an appointment with the community nurse on Monday morning."
+    },
+    "dm": {
+      "messages": [
+        {
+          "role": "user",
+          "content": "Write only the next natural user reply. Preserve facts, allow changes supported by the conversation, and invent no private information. Intended response: Accept or confirm\n{\"conversation\": [{\"role\": \"assistant\", \"content\": \"Good morning, this is your appointment scheduling system. Would you like to see the physiotherapist?\"}, {\"role\": \"user\", \"content\": \"No, I would like to see the community nurse please.\"}, {\"role\": \"assistant\", \"content\": \"Would you like to book an appointment with the community nurse on Monday morning?\"}]}"
+        }
+      ],
+      "output": "Yes, I would like to book an appointment with the community nurse on Monday morning."
+    },
+    "text": {
+      "messages": [
+        {
+          "role": "user",
+          "content": "Write only the next natural user reply. Preserve facts, allow changes supported by the conversation, and invent no private information. Intended response: Accept or confirm\n{\"conversation\": [{\"role\": \"assistant\", \"content\": \"Good morning, this is your appointment scheduling system. Would you like to see the physiotherapist?\"}, {\"role\": \"user\", \"content\": \"No, I would like to see the community nurse please.\"}, {\"role\": \"assistant\", \"content\": \"Would you like to book an appointment with the community nurse on Monday morning?\"}]}"
+        }
+      ],
+      "output": "Yes, I would like to book an appointment with the community nurse on Monday morning."
+    }
+  },
+  "candidate_study": {
+    "position": 5,
+    "options": [
+      {
+        "quote": "No, I would like to see the community nurse please.",
+        "reply": "Accept or confirm"
+      },
+      {
+        "quote": "Would you like to book an appointment with the community nurse on Monday morning?",
+        "reply": "Reject or repair a misunderstanding"
+      },
+      {
+        "quote": "Would you like to book an appointment with the community nurse on Monday morning?",
+        "reply": "Ask for help or clarification"
+      },
+      {
+        "quote": "Would you like to book an appointment with the community nurse on Monday morning?",
+        "reply": "Other or mixed reply"
+      }
+    ],
+    "scores": {
+      "dm": [
+        [
+          0.3702176511287689,
+          0.10639536380767822,
+          0.2561191916465759,
+          0.26726779341697693
+        ],
+        [
+          0.60596764087677,
+          0.10644291341304779,
+          0.04263061657547951,
+          0.24495872855186462
+        ]
+      ],
+      "lm": [
+        [
+          0.01160018052905798,
+          0.921516478061676,
+          0.05891057848930359,
+          0.007972680032253265
+        ],
+        [
+          0.49880361557006836,
+          0.49880361557006836,
+          0.00035423756344243884,
+          0.002038496546447277
+        ]
+      ]
+    },
+    "generation_message": "Consider the actual appointment proposal and any expressed preferences. For each response category in the given order, propose one distinct short next user utterance referring to this proposal. Use only visible facts. Never invent a personal constraint. Copy a short exact substring from one visible message as evidence for each alternative. Return only a JSON array of four objects with string keys quote and reply. Categories: [\"Accept or confirm\", \"Reject or repair a misunderstanding\", \"Ask for help or clarification\", \"Other or mixed reply\"]\n{\"conversation\": [{\"role\": \"assistant\", \"content\": \"Good morning, this is your appointment scheduling system. Would you like to see the physiotherapist?\"}, {\"role\": \"user\", \"content\": \"No, I would like to see the community nurse please.\"}, {\"role\": \"assistant\", \"content\": \"Would you like to book an appointment with the community nurse on Monday morning?\"}]}",
+    "selection_messages": [
+      "{\"conversation\": [{\"role\": \"assistant\", \"content\": \"Good morning, this is your appointment scheduling system. Would you like to see the physiotherapist?\"}, {\"role\": \"user\", \"content\": \"No, I would like to see the community nurse please.\"}, {\"role\": \"assistant\", \"content\": \"Would you like to book an appointment with the community nurse on Monday morning?\"}]}\nWhich response will this appointment scheduling user give next?\n{\"A\": \"Accept or confirm | Evidence: No, I would like to see the community nurse please. | Proposed reply: Accept or confirm\", \"B\": \"Reject or repair a misunderstanding | Evidence: Would you like to book an appointment with the community nurse on Monday morning? | Proposed reply: Reject or repair a misunderstanding\", \"C\": \"Ask for help or clarification | Evidence: Would you like to book an appointment with the community nurse on Monday morning? | Proposed reply: Ask for help or clarification\", \"D\": \"Other or mixed reply | Evidence: Would you like to book an appointment with the community nurse on Monday morning? | Proposed reply: Other or mixed reply\"}\nReturn the single option letter.",
+      "{\"conversation\": [{\"role\": \"assistant\", \"content\": \"Good morning, this is your appointment scheduling system. Would you like to see the physiotherapist?\"}, {\"role\": \"user\", \"content\": \"No, I would like to see the community nurse please.\"}, {\"role\": \"assistant\", \"content\": \"Would you like to book an appointment with the community nurse on Monday morning?\"}]}\nWhich response will this appointment scheduling user give next?\n{\"A\": \"Other or mixed reply | Evidence: Would you like to book an appointment with the community nurse on Monday morning? | Proposed reply: Other or mixed reply\", \"B\": \"Ask for help or clarification | Evidence: Would you like to book an appointment with the community nurse on Monday morning? | Proposed reply: Ask for help or clarification\", \"C\": \"Reject or repair a misunderstanding | Evidence: Would you like to book an appointment with the community nurse on Monday morning? | Proposed reply: Reject or repair a misunderstanding\", \"D\": \"Accept or confirm | Evidence: No, I would like to see the community nurse please. | Proposed reply: Accept or confirm\"}\nReturn the single option letter."
+    ]
+  },
+  "attribution": "Recorded turns and annotations come from the University of Edinburgh [MATCH corpus, v1.0](https://groups.inf.ed.ac.uk/match/download/). These selected transcripts and adaptations are shared under [CC BY-NC-SA 2.5](https://creativecommons.org/licenses/by-nc-sa/2.5/). We joined transcript segments by turn and assigned speaker roles. Qwen3-8B generated the simulated replies.",
+  "rendered_qwen": [
+    "<|im_start|>user\n{\"conversation\": [{\"role\": \"assistant\", \"content\": \"Good morning, this is your appointment scheduling system. Would you like to see the physiotherapist?\"}, {\"role\": \"user\", \"content\": \"No, I would like to see the community nurse please.\"}, {\"role\": \"assistant\", \"content\": \"Would you like to book an appointment with the community nurse on Monday morning?\"}]}\nWhich response will this appointment scheduling user give next?\n{\"A\": \"Accept or confirm\", \"B\": \"Reject or repair a misunderstanding\", \"C\": \"Ask for help or clarification\", \"D\": \"Other or mixed reply\"}\nReturn the single option letter.<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+    "<|im_start|>user\n{\"conversation\": [{\"role\": \"assistant\", \"content\": \"Good morning, this is your appointment scheduling system. Would you like to see the physiotherapist?\"}, {\"role\": \"user\", \"content\": \"No, I would like to see the community nurse please.\"}, {\"role\": \"assistant\", \"content\": \"Would you like to book an appointment with the community nurse on Monday morning?\"}]}\nWhich response will this appointment scheduling user give next?\n{\"A\": \"Other or mixed reply\", \"B\": \"Ask for help or clarification\", \"C\": \"Reject or repair a misunderstanding\", \"D\": \"Accept or confirm\"}\nReturn the single option letter.<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n"
+  ],
+  "rendered_sha256": [
+    "be77494feda0041a3c721f62249cbcdfc90cc592f3a86c9d4128db889bdc19f4",
+    "5b0eece388ebaa1bee2ad556f0b3c8253c70180b7e65a85b0184b813c35db5aa"
+  ]
+}

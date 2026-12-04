@@ -1,5 +1,7 @@
 # Classifier then Qwen
 
+[Four replies from the same writer](../01-forecast/examples/11.md#generating-a-reply) · [Generated user and assistant turns](exchange.md)
+
 [Expressing a decision](README.md) · [All studies](../../README.md)
 
 Use the top [text prediction](../01-forecast/classifier.md).

@@ -1,5 +1,7 @@
 # What the writer conveys
 
+[Four replies from the same writer](../01-forecast/examples/11.md#generating-a-reply) · [Generated user and assistant turns](exchange.md)
+
 ## Reply category
 
 On [240 MATCH turns](replies.json), Qwen wrote every reply. An automatic reader matched 1,492 of 1,630 labels on recorded human replies. Its accuracy on generated text is unknown.

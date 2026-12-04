@@ -1,0 +1,233 @@
+{
+  "position": 15,
+  "history": [
+    {
+      "role": "assistant",
+      "content": "Would you like to see the physiotherapist?"
+    },
+    {
+      "role": "user",
+      "content": "No."
+    },
+    {
+      "role": "assistant",
+      "content": "Would you like to see the occupational therapist?"
+    },
+    {
+      "role": "user",
+      "content": "Yes."
+    },
+    {
+      "role": "assistant",
+      "content": "Would you like to book an appointment with the occupational therapist on Tuesday afternoon?"
+    },
+    {
+      "role": "user",
+      "content": "Yes."
+    },
+    {
+      "role": "assistant",
+      "content": "When would you like to book an appointment on Tuesday afternoon, 4:00 p.m?"
+    }
+  ],
+  "observed": "Yes.",
+  "category": "Accept or confirm",
+  "qwen_messages": [
+    [
+      {
+        "role": "user",
+        "content": "{\"conversation\": [{\"role\": \"assistant\", \"content\": \"Would you like to see the physiotherapist?\"}, {\"role\": \"user\", \"content\": \"No.\"}, {\"role\": \"assistant\", \"content\": \"Would you like to see the occupational therapist?\"}, {\"role\": \"user\", \"content\": \"Yes.\"}, {\"role\": \"assistant\", \"content\": \"Would you like to book an appointment with the occupational therapist on Tuesday afternoon?\"}, {\"role\": \"user\", \"content\": \"Yes.\"}, {\"role\": \"assistant\", \"content\": \"When would you like to book an appointment on Tuesday afternoon, 4:00 p.m?\"}]}\nWhich response will this appointment scheduling user give next?\n{\"A\": \"Accept or confirm\", \"B\": \"Reject or repair a misunderstanding\", \"C\": \"Ask for help or clarification\", \"D\": \"Other or mixed reply\"}\nReturn the single option letter."
+      }
+    ],
+    [
+      {
+        "role": "user",
+        "content": "{\"conversation\": [{\"role\": \"assistant\", \"content\": \"Would you like to see the physiotherapist?\"}, {\"role\": \"user\", \"content\": \"No.\"}, {\"role\": \"assistant\", \"content\": \"Would you like to see the occupational therapist?\"}, {\"role\": \"user\", \"content\": \"Yes.\"}, {\"role\": \"assistant\", \"content\": \"Would you like to book an appointment with the occupational therapist on Tuesday afternoon?\"}, {\"role\": \"user\", \"content\": \"Yes.\"}, {\"role\": \"assistant\", \"content\": \"When would you like to book an appointment on Tuesday afternoon, 4:00 p.m?\"}]}\nWhich response will this appointment scheduling user give next?\n{\"A\": \"Other or mixed reply\", \"B\": \"Ask for help or clarification\", \"C\": \"Reject or repair a misunderstanding\", \"D\": \"Accept or confirm\"}\nReturn the single option letter."
+      }
+    ]
+  ],
+  "message_sha256": [
+    "bb1331fbe20af3e2ea0e7271bdcbd428ccfa69c76b2f29f1010de148531d0a2a",
+    "95052072a9334380f9d41a00f054e75eb1ace981e43c420c6c0e9243c1213895"
+  ],
+  "decision_inputs": [
+    {
+      "state": {
+        "conversation": [
+          {
+            "role": "assistant",
+            "content": "Would you like to see the physiotherapist?"
+          },
+          {
+            "role": "user",
+            "content": "No."
+          },
+          {
+            "role": "assistant",
+            "content": "Would you like to see the occupational therapist?"
+          },
+          {
+            "role": "user",
+            "content": "Yes."
+          },
+          {
+            "role": "assistant",
+            "content": "Would you like to book an appointment with the occupational therapist on Tuesday afternoon?"
+          },
+          {
+            "role": "user",
+            "content": "Yes."
+          },
+          {
+            "role": "assistant",
+            "content": "When would you like to book an appointment on Tuesday afternoon, 4:00 p.m?"
+          }
+        ]
+      },
+      "question": {
+        "type": "choice",
+        "instructions": "Which response will this appointment scheduling user give next?",
+        "criteria": {
+          "A": "Accept or confirm",
+          "B": "Reject or repair a misunderstanding",
+          "C": "Ask for help or clarification",
+          "D": "Other or mixed reply"
+        }
+      }
+    },
+    {
+      "state": {
+        "conversation": [
+          {
+            "role": "assistant",
+            "content": "Would you like to see the physiotherapist?"
+          },
+          {
+            "role": "user",
+            "content": "No."
+          },
+          {
+            "role": "assistant",
+            "content": "Would you like to see the occupational therapist?"
+          },
+          {
+            "role": "user",
+            "content": "Yes."
+          },
+          {
+            "role": "assistant",
+            "content": "Would you like to book an appointment with the occupational therapist on Tuesday afternoon?"
+          },
+          {
+            "role": "user",
+            "content": "Yes."
+          },
+          {
+            "role": "assistant",
+            "content": "When would you like to book an appointment on Tuesday afternoon, 4:00 p.m?"
+          }
+        ]
+      },
+      "question": {
+        "type": "choice",
+        "instructions": "Which response will this appointment scheduling user give next?",
+        "criteria": {
+          "A": "Other or mixed reply",
+          "B": "Ask for help or clarification",
+          "C": "Reject or repair a misunderstanding",
+          "D": "Accept or confirm"
+        }
+      }
+    }
+  ],
+  "aligned_probabilities": {
+    "dm": [
+      [
+        0.7420299649238586,
+        0.06455976516008377,
+        0.11202014982700348,
+        0.08139006793498993
+      ],
+      [
+        0.7638492584228516,
+        0.07058513909578323,
+        0.048801831901073456,
+        0.11676377803087234
+      ]
+    ],
+    "lm": [
+      [
+        0.9996256828308105,
+        7.48238162486814e-05,
+        9.607568063074723e-05,
+        0.00020339222101029009
+      ],
+      [
+        1.0,
+        4.94445018262013e-09,
+        1.7257828943684217e-08,
+        2.2159490242756874e-08
+      ]
+    ]
+  },
+  "training_frequency": [
+    0.7396449704142012,
+    0.1574874829312699,
+    0.009103322712790168,
+    0.09376422394173874
+  ],
+  "classifier": [
+    0.8897376168329322,
+    0.1034903517039286,
+    0.0034925878388982934,
+    0.003279443624240992
+  ],
+  "generation": {
+    "direct": {
+      "messages": [
+        {
+          "role": "user",
+          "content": "Write only the next natural user reply. Preserve facts, allow changes supported by the conversation, and invent no private information. \n{\"conversation\": [{\"role\": \"assistant\", \"content\": \"Would you like to see the physiotherapist?\"}, {\"role\": \"user\", \"content\": \"No.\"}, {\"role\": \"assistant\", \"content\": \"Would you like to see the occupational therapist?\"}, {\"role\": \"user\", \"content\": \"Yes.\"}, {\"role\": \"assistant\", \"content\": \"Would you like to book an appointment with the occupational therapist on Tuesday afternoon?\"}, {\"role\": \"user\", \"content\": \"Yes.\"}, {\"role\": \"assistant\", \"content\": \"When would you like to book an appointment on Tuesday afternoon, 4:00 p.m?\"}]}"
+        }
+      ],
+      "output": "4:00 p.m. is a good time. I'll book the appointment."
+    },
+    "lm": {
+      "messages": [
+        {
+          "role": "user",
+          "content": "Write only the next natural user reply. Preserve facts, allow changes supported by the conversation, and invent no private information. Intended response: Accept or confirm\n{\"conversation\": [{\"role\": \"assistant\", \"content\": \"Would you like to see the physiotherapist?\"}, {\"role\": \"user\", \"content\": \"No.\"}, {\"role\": \"assistant\", \"content\": \"Would you like to see the occupational therapist?\"}, {\"role\": \"user\", \"content\": \"Yes.\"}, {\"role\": \"assistant\", \"content\": \"Would you like to book an appointment with the occupational therapist on Tuesday afternoon?\"}, {\"role\": \"user\", \"content\": \"Yes.\"}, {\"role\": \"assistant\", \"content\": \"When would you like to book an appointment on Tuesday afternoon, 4:00 p.m?\"}]}"
+        }
+      ],
+      "output": "4:00 p.m."
+    },
+    "dm": {
+      "messages": [
+        {
+          "role": "user",
+          "content": "Write only the next natural user reply. Preserve facts, allow changes supported by the conversation, and invent no private information. Intended response: Accept or confirm\n{\"conversation\": [{\"role\": \"assistant\", \"content\": \"Would you like to see the physiotherapist?\"}, {\"role\": \"user\", \"content\": \"No.\"}, {\"role\": \"assistant\", \"content\": \"Would you like to see the occupational therapist?\"}, {\"role\": \"user\", \"content\": \"Yes.\"}, {\"role\": \"assistant\", \"content\": \"Would you like to book an appointment with the occupational therapist on Tuesday afternoon?\"}, {\"role\": \"user\", \"content\": \"Yes.\"}, {\"role\": \"assistant\", \"content\": \"When would you like to book an appointment on Tuesday afternoon, 4:00 p.m?\"}]}"
+        }
+      ],
+      "output": "4:00 p.m."
+    },
+    "text": {
+      "messages": [
+        {
+          "role": "user",
+          "content": "Write only the next natural user reply. Preserve facts, allow changes supported by the conversation, and invent no private information. Intended response: Accept or confirm\n{\"conversation\": [{\"role\": \"assistant\", \"content\": \"Would you like to see the physiotherapist?\"}, {\"role\": \"user\", \"content\": \"No.\"}, {\"role\": \"assistant\", \"content\": \"Would you like to see the occupational therapist?\"}, {\"role\": \"user\", \"content\": \"Yes.\"}, {\"role\": \"assistant\", \"content\": \"Would you like to book an appointment with the occupational therapist on Tuesday afternoon?\"}, {\"role\": \"user\", \"content\": \"Yes.\"}, {\"role\": \"assistant\", \"content\": \"When would you like to book an appointment on Tuesday afternoon, 4:00 p.m?\"}]}"
+        }
+      ],
+      "output": "4:00 p.m."
+    }
+  },
+  "candidate_study": null,
+  "attribution": "Recorded turns and annotations come from the University of Edinburgh [MATCH corpus, v1.0](https://groups.inf.ed.ac.uk/match/download/). These selected transcripts and adaptations are shared under [CC BY-NC-SA 2.5](https://creativecommons.org/licenses/by-nc-sa/2.5/). We joined transcript segments by turn and assigned speaker roles. Qwen3-8B generated the simulated replies.",
+  "rendered_qwen": [
+    "<|im_start|>user\n{\"conversation\": [{\"role\": \"assistant\", \"content\": \"Would you like to see the physiotherapist?\"}, {\"role\": \"user\", \"content\": \"No.\"}, {\"role\": \"assistant\", \"content\": \"Would you like to see the occupational therapist?\"}, {\"role\": \"user\", \"content\": \"Yes.\"}, {\"role\": \"assistant\", \"content\": \"Would you like to book an appointment with the occupational therapist on Tuesday afternoon?\"}, {\"role\": \"user\", \"content\": \"Yes.\"}, {\"role\": \"assistant\", \"content\": \"When would you like to book an appointment on Tuesday afternoon, 4:00 p.m?\"}]}\nWhich response will this appointment scheduling user give next?\n{\"A\": \"Accept or confirm\", \"B\": \"Reject or repair a misunderstanding\", \"C\": \"Ask for help or clarification\", \"D\": \"Other or mixed reply\"}\nReturn the single option letter.<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+    "<|im_start|>user\n{\"conversation\": [{\"role\": \"assistant\", \"content\": \"Would you like to see the physiotherapist?\"}, {\"role\": \"user\", \"content\": \"No.\"}, {\"role\": \"assistant\", \"content\": \"Would you like to see the occupational therapist?\"}, {\"role\": \"user\", \"content\": \"Yes.\"}, {\"role\": \"assistant\", \"content\": \"Would you like to book an appointment with the occupational therapist on Tuesday afternoon?\"}, {\"role\": \"user\", \"content\": \"Yes.\"}, {\"role\": \"assistant\", \"content\": \"When would you like to book an appointment on Tuesday afternoon, 4:00 p.m?\"}]}\nWhich response will this appointment scheduling user give next?\n{\"A\": \"Other or mixed reply\", \"B\": \"Ask for help or clarification\", \"C\": \"Reject or repair a misunderstanding\", \"D\": \"Accept or confirm\"}\nReturn the single option letter.<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n"
+  ],
+  "rendered_sha256": [
+    "a75a63d4e2e52bcb67dea043f591597cbdfb3caad2ba63ef3f4ea4e9093c40f7",
+    "9ad2139b4844e5ea772ac3cd237b08700e9dba734cbf41e2e3033031dfffc751"
+  ]
+}

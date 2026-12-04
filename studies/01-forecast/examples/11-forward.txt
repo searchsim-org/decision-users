@@ -1,0 +1,10 @@
+<|im_start|>user
+{"conversation": [{"role": "assistant", "content": "You would like to see the diabetes nurse. Is that correct?"}, {"role": "user", "content": "Yes please."}, {"role": "assistant", "content": "On which day would you like to come, Tuesday morning or Wednesday afternoon?"}, {"role": "user", "content": "Uh Tuesday morning would be okay."}, {"role": "assistant", "content": "You would like to make an appointment on Tuesday morning. Is that correct?"}, {"role": "user", "content": "Yes."}, {"role": "assistant", "content": "At what time would you like to make an appointment, 11:00 a.m or 11:30 a.m?"}]}
+Which response will this appointment scheduling user give next?
+{"A": "Accept or confirm", "B": "Reject or repair a misunderstanding", "C": "Ask for help or clarification", "D": "Other or mixed reply"}
+Return the single option letter.<|im_end|>
+<|im_start|>assistant
+<think>
+
+</think>
+

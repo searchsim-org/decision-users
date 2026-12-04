@@ -1,5 +1,7 @@
 # Jev 1.14.0
 
+[Inputs, instructions and outcomes for the 60-goal comparison](interaction.md)
+
 [Task outcomes and cost](README.md) · [All studies](../../README.md)
 
 Score the domain and up to four preceding turns. Apply the fitted probability adjustment and draw a request.

@@ -1,5 +1,7 @@
 # Jebadiah 4B v2
 
+[Exact Qwen prompts](examples/11.md#exact-qwen-prompts) · [Conversation, scores and generated replies](examples/11.md) · [Inspect any of the 1,630 inputs](examples/README.md)
+
 [Forecasting replies](README.md) · [All studies](../../README.md)
 
 Use the released choice renderer with the conversation as state, a 4,096-token limit and the checkpoint choice temperature. Align the candidate scores to A–D. Normalize separately for each order and average after undoing the reversal.

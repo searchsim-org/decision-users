@@ -1,5 +1,7 @@
 # Remembering what still matters
 
+[A recorded choice between two offers](example.md)
+
 Current endorsements raised exact matches from 518 to 674 of 925 selections. Earlier versions and endorsements added two more.
 
 The bargaining interface records the selected proposal. This lets us separate knowledge of the available offers from interpreting dialogue. We score changes of selection with at least two choices. The independent unit is the participant matching block.

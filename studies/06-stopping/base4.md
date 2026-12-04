@@ -1,5 +1,7 @@
 # 4B v2 released
 
+[Stop probabilities throughout a recorded conversation](example.md)
+
 [Stopping](README.md) · [All studies](../../README.md)
 
 Jebadiah. Use the last six messages and the checkpoint temperature.

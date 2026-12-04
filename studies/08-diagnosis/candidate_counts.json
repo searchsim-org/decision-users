@@ -1,0 +1,81 @@
+{
+  "copied_fields_per_set": {
+    "4": 562,
+    "0": 904,
+    "unscored": 159,
+    "1": 2,
+    "2": 3
+  },
+  "all": {
+    "assigned": 1630,
+    "objections": 329,
+    "four_class_classifier": {
+      "inspected": 165,
+      "found": 108
+    },
+    "abstract_lm": {
+      "inspected": 165,
+      "found": 75
+    },
+    "abstract_dm": {
+      "inspected": 165,
+      "found": 45
+    },
+    "candidate_lm": {
+      "inspected": 165,
+      "found": 35
+    },
+    "candidate_dm": {
+      "inspected": 165,
+      "found": 47
+    }
+  },
+  "no_exact_copies": {
+    "assigned": 904,
+    "objections": 195,
+    "four_class_classifier": {
+      "inspected": 93,
+      "found": 63
+    },
+    "abstract_lm": {
+      "inspected": 93,
+      "found": 33
+    },
+    "abstract_dm": {
+      "inspected": 93,
+      "found": 28
+    },
+    "candidate_lm": {
+      "inspected": 93,
+      "found": 17
+    },
+    "candidate_dm": {
+      "inspected": 93,
+      "found": 22
+    }
+  },
+  "all_four_copied": {
+    "assigned": 562,
+    "objections": 106,
+    "four_class_classifier": {
+      "inspected": 59,
+      "found": 41
+    },
+    "abstract_lm": {
+      "inspected": 59,
+      "found": 35
+    },
+    "abstract_dm": {
+      "inspected": 59,
+      "found": 19
+    },
+    "candidate_lm": {
+      "inspected": 59,
+      "found": 11
+    },
+    "candidate_dm": {
+      "inspected": 59,
+      "found": 17
+    }
+  }
+}

@@ -1,5 +1,7 @@
 # Designing the choice
 
+[Both option orders and their scores on the same exchange](../01-forecast/examples/2.md#predicting-the-reply)
+
 [All studies](../../README.md)
 
 Vary the question, label order and calibration. Keep the observed history fixed within each comparison.

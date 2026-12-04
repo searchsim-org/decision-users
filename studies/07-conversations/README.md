@@ -1,5 +1,7 @@
 # Task outcomes and cost
 
+[Inputs, instructions and outcomes for the 60-goal comparison](interaction.md)
+
 [All studies](../../README.md)
 
 Track fulfillment, endings and costs on shared tasks. The ten recovery tasks and the larger travel sample use different success criteria.

@@ -1,5 +1,7 @@
 # Text classifier
 
+[Exact Qwen prompts](examples/11.md#exact-qwen-prompts) · [Conversation, scores and generated replies](examples/11.md) · [Inspect any of the 1,630 inputs](examples/README.md)
+
 [Forecasting replies](README.md) · [All studies](../../README.md)
 
 No prompt. Predict from the latest question followed by [EARLIER] and the preceding speaker-tagged text. Fit word unigrams and bigrams and within-word character 3–5 grams separately. Each TF–IDF vocabulary uses sublinear counts, minimum document frequency 2 and at most 16,000 features. Concatenate and fit logistic regression (C=2, maximum 400 iterations).

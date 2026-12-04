@@ -2,7 +2,22 @@
 
 Where does a separate decision model help a simulated user? Choose a study below for its inputs, comparisons and measurements.
 
-[Start with the Qwen prompt](studies/01-forecast/qwen.md) · [Browse by purpose](comparisons.md) · [Browse by dataset](datasets.md) · [Browse by model](models.md)
+[Browse prompts by study](prompts.md) · [Exact Qwen prompts](studies/01-forecast/qwen.md) · [Generated conversations](studies/05-realization/exchange.md) · [Browse by purpose](comparisons.md) · [Browse by dataset](datasets.md) · [Browse by model](models.md)
+
+## Inspect the runs
+
+| Study | What you can inspect |
+|---|---|
+| 1. Predict the next move | [Recorded exchange, both prompts, scores and withheld reply](studies/01-forecast/examples/11.md) · [Reconstruct any input](studies/01-forecast/examples/) |
+| 2. Change the question | [Scores before and after reversing the options](studies/01-forecast/examples/2.md#predicting-the-reply) |
+| 3. Track earlier choices | [Two competing offers and the recorded selection](studies/03-memory/example.md) |
+| 4. Vary the reply | [Three answers to the same question](studies/04-variation/example.md) |
+| 5. Write the reply | [Four saved replies](studies/01-forecast/examples/5.md#generating-a-reply) · [What the assistant said next](studies/05-realization/exchange.md) |
+| 6. Decide when to stop | [Turn probabilities, thresholds and the human ending](studies/06-stopping/example.md) |
+| 7. Compare complete conversations | [Who saw what and how the assistant handled requests](studies/07-conversations/interaction.md). Aggregate results only. |
+| 8. Find likely objections | [What the candidate generator actually returned](studies/08-diagnosis/alternatives.md) |
+
+The examples illustrate individual decisions. The study pages below give the full counts.
 
 ## Reproducing human behavior
 
@@ -25,4 +40,4 @@ Where does a separate decision model help a simulated user? Choose a study below
 
 Run `python3 summarize.py` to inspect the released aggregates. The [MATCH utilities](studies/01-forecast/match.py) build the model inputs and score probabilities. The [bargaining replay](studies/03-memory/evidence.md) recomputes choices from the original release.
 
-Study pages document individual comparisons. Only the analyses with linked code can be run here. Obtain source data and model weights separately from their publishers. No participant histories are distributed.
+Study pages document individual comparisons. Only the analyses with linked code can be run here. Obtain source data and model weights separately from their publishers. Selected public corpus excerpts carry their own attribution and terms. Full histories and private run files stay outside this repository.

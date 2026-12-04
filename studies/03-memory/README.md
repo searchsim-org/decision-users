@@ -1,5 +1,7 @@
 # Remembering preferences
 
+[A recorded choice between two offers](example.md)
+
 [All studies](../../README.md)
 
 Test whether past choices, current support or earlier disclosures help predict the next action.

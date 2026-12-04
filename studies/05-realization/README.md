@@ -1,5 +1,7 @@
 # Expressing a decision
 
+[Four replies from the same writer](../01-forecast/examples/11.md#generating-a-reply) · [Generated user and assistant turns](exchange.md)
+
 [All studies](../../README.md)
 
 Separate the intended action, the words produced and the partner’s response.

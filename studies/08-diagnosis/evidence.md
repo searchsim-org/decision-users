@@ -1,23 +1,27 @@
 # Finding rejections and repairs
 
+[Generated candidates, copied labels and inspection results](alternatives.md)
+
 Among 1,630 appointment proposals in 419 MATCH dialogues, 329 led to rejection or repair. We rank proposals before seeing the human reply. The columns count cases found when inspecting roughly 5%, 10% or 20% of proposals. We round up within each of five held-out groups.
 
 | Ranking method | 84 inspections | 165 inspections | 328 inspections |
 |---|---:|---:|---:|
 | Direct Qwen with a supervised reply reader | 28 | 56 | 131 |
 | Qwen choosing an action | 44 | 75 | 108 |
-| Qwen choosing a reply | 19 | 35 | 74 |
+| Qwen scoring candidates | 19 | 35 | 74 |
 | Jebadiah choosing an action | 18 | 45 | 100 |
-| Jebadiah choosing a reply | 29 | 47 | 88 |
+| Jebadiah scoring candidates | 29 | 47 | 88 |
 | Classifier trained on human responses | 58 | 109 | 184 |
 
-Random inspection would find about 33 cases in 165. At that budget Jebadiah gained two cases by choosing replies. The paired participant bootstrap interval spans 11 fewer to 14 more. The gain changes direction at the largest budget.
+Random inspection would find about 33 cases in 165. At that budget Jebadiah found two more cases with candidates. The paired participant bootstrap interval spans 11 fewer to 14 more. The gain changes direction at the largest budget.
 
-## What a complete reply costs
+Of the 1,471 scored sets, 562 contained the four category names in place of replies. The [candidate audit](alternatives.md) separates these cases.
 
-Qwen writes four possible replies, each with an excerpt from the conversation. We check that the replies differ and the excerpts occur in the history. Both selectors score both orders. We average the probabilities after matching options across orders.
+## What generating candidates costs
 
-We obtained complete sets for 1,471 proposals. Reversing the replies changed Jebadiah's choice in 530 cases (36%). Restricting evaluation to complete sets, Jebadiah found 42 cases with actions and 45 with replies in 151 inspections.
+We ask Qwen for four possible replies, each with an excerpt from the conversation. We check that the replies differ and the excerpts occur in the history. Both selectors score both orders. We average the probabilities after matching options across orders.
+
+We scored candidate sets for 1,471 proposals. Reversing the candidates changed Jebadiah's choice in 530 cases (36%). Restricting evaluation to scored sets, Jebadiah found 42 cases with actions and 45 with candidates in 151 inspections.
 
 Writing and scoring the options took 9,271 seconds across the workload, including unsuccessful attempts. Direct generation took 731 seconds. The 12.7-fold difference excludes the reply reader and assistant. See [aggregate results](results.json) for coverage, timings and paired intervals.
 

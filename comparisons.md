@@ -82,9 +82,9 @@
 
 - [Read a direct reply](studies/08-diagnosis/reader.md)
 - [Qwen scores classes](studies/08-diagnosis/qclass.md)
-- [Qwen scores utterances](studies/08-diagnosis/qreply.md)
+- [Qwen scores candidates](studies/08-diagnosis/qreply.md)
 - [Jebadiah scores classes](studies/08-diagnosis/jclass.md)
-- [Jebadiah scores utterances](studies/08-diagnosis/jreply.md)
+- [Jebadiah scores candidates](studies/08-diagnosis/jreply.md)
 - [Supervised objection score](studies/08-diagnosis/trained.md)
 - [Inspection budget](studies/08-diagnosis/budget.md)
 - [Qwen3.5-4B](studies/08-diagnosis/forumq.md)

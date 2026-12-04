@@ -1,5 +1,7 @@
 # Direct Qwen
 
+[Inputs, instructions and outcomes for the 60-goal comparison](interaction.md)
+
 [Task outcomes and cost](README.md) · [All studies](../../README.md)
 
 Give the model its task and public history without a selected action.

@@ -1,5 +1,7 @@
 # Stopping
 
+[Stop probabilities throughout a recorded conversation](example.md)
+
 [All studies](../../README.md)
 
 Compare forecasts at recorded turns, then give the model control in live conversations.
