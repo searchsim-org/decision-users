@@ -22,3 +22,7 @@ Separate the intended action, the words produced and the partner’s response.
 - [Request specificity](detail.md)
 - [Minecraft](blocks.md)
 - [Choosing facts before writing](design.md)
+
+## MATCH prediction and recognition
+
+The [text selector](../01-forecast/classifier.md) sees the conversation up to the offer and predicts the next reply type. The reader sees only the reply and assigns a type after generation. Both use word and character TF-IDF features and train on other callers. The [writer instructions](freewriter.md) and [input builders](../01-forecast/match.py) show how to supply the selected action or leave it unspecified.
