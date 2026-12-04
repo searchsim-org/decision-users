@@ -1,5 +1,7 @@
 # Haiku with rules
 
+[How did the user respond when the first search failed?](college.md)
+
 [Task outcomes and cost](README.md) · [All studies](../../README.md)
 
 Haiku selects among the actions allowed by the current offer. The rule ends the interaction once the offer and requested facts are verified. Haiku writes.

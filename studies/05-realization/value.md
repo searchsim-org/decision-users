@@ -1,5 +1,7 @@
 # Explicit answer
 
+[Did the reply give the requested area?](area.md)
+
 [Expressing a decision](README.md) · [All studies](../../README.md)
 
 Repeat the private value in the instruction.

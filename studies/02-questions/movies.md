@@ -1,5 +1,7 @@
 # IARD calibration
 
+[What changed after calibration?](adjustment.md)
+
 [Designing the choice](README.md) · [All studies](../../README.md)
 
 14 of 16 assigned movie advice turns. Exclude two previously seen inputs.

@@ -1,6 +1,10 @@
 # Examples by question
 
-Saved outputs come from the original runs. Recomputations require the released dataset. Averages describe a group and cannot recover an individual reply.
+Each study links to the outputs for its questions. Saved examples come from the original runs. Where we fitted the original analysis again, we label the scores as recomputed. We selected examples to illustrate specific outcomes. Use the full study results to judge how often they occurred.
+
+Of the 32 questions below, 30 have results. Some examples show probabilities, actions or costs because those are what the study measured.
+
+The live stopping files retain rewards and calls. The strategy comparison measures rates across users. Neither provides a dialogue for that comparison. Two questions have no experimental result yet, the [matched specialist comparison](studies/07-conversations/specialists.md) and [assistant training](studies/08-diagnosis/train.md).
 
 1. [Forecasting replies](studies/01-forecast/examples.md) — next reply, limited supervision.
 

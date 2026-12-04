@@ -1,5 +1,7 @@
 # What each model saw during a conversation
 
+[How did the same task unfold with different users?](dialogues.md)
+
 [Direct user](directuser.md) · [Jev](jev.md) · [Microsoft](microsoft.md) · [Strands](tuned.md) · [Fixed rate](fixed.md)
 
 All five original users faced the same assistant on 60 MultiWOZ goals. The direct user received its task and up to eight public history entries. The released agenda used its own wording. Three other users shared an agenda and a Qwen writer. We changed who decided whether to request missing facts after an offer. The fixed rate is an additional control.

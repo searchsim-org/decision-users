@@ -1,5 +1,7 @@
 # Twelve training callers
 
+[How much did four training participants tell us?](limited.md)
+
 [Forecasting replies](README.md) · [All studies](../../README.md)
 
 Train only on offer responses. Average loss over five participant subsets.

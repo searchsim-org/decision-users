@@ -1,5 +1,7 @@
 # Direct Qwen
 
+[How did the same task unfold with different users?](dialogues.md)
+
 [Inputs, instructions and outcomes for the 60-goal comparison](interaction.md)
 
 [Task outcomes and cost](README.md) · [All studies](../../README.md)

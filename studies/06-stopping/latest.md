@@ -1,5 +1,7 @@
 # Latest exchange
 
+[Separate 4B memory comparison](sessions.md)
+
 [Stopping](README.md) · [All studies](../../README.md)
 
 Only the latest exchange.

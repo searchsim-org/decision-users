@@ -1,5 +1,7 @@
 # Four reasons
 
+[Does giving reasons change the stop probability?](endings.md)
+
 [Designing the choice](README.md) · [All studies](../../README.md)
 
 ```text

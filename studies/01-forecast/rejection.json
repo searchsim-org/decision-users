@@ -1,0 +1,140 @@
+{
+  "history": [
+    {
+      "role": "assistant",
+      "content": "Good morning, this is your appointment scheduling system. Would you like to see the diabetes nurse?"
+    }
+  ],
+  "classifier": [
+    0.322705630654686,
+    0.5830604897850337,
+    0.002875788945732105,
+    0.09135809061454808
+  ],
+  "scores": {
+    "dm": [
+      [
+        0.6284171342849731,
+        0.09834570437669754,
+        0.16498038172721863,
+        0.10825684666633606
+      ],
+      [
+        0.639409601688385,
+        0.10646891593933105,
+        0.08015882223844528,
+        0.17396266758441925
+      ]
+    ],
+    "lm": [
+      [
+        0.9610687494277954,
+        0.00022158387582749128,
+        0.03726467862725258,
+        0.0014449084410443902
+      ],
+      [
+        0.8508610725402832,
+        2.1793009636894567e-06,
+        0.0012792178895324469,
+        0.14785747230052948
+      ]
+    ]
+  },
+  "replies": {
+    "direct": "No, I would like to see the cardiologist instead.",
+    "text": "I'm looking for the diabetes nurse.",
+    "lm": "Yes, I would like to see the diabetes nurse.",
+    "dm": "Yes, I would like to see the diabetes nurse."
+  },
+  "observed": "No thank you. I'd like to see the physiotherapist.",
+  "labels": [
+    "Accept or confirm",
+    "Reject or repair a misunderstanding",
+    "Ask for help or clarification",
+    "Other or mixed reply"
+  ],
+  "recorded_label": "Reject or repair a misunderstanding",
+  "score_order": "Both rows follow labels. The second comes from the reversed prompt.",
+  "selector_inputs": [
+    {
+      "qwen_messages": [
+        {
+          "role": "user",
+          "content": "{\"conversation\": [{\"role\": \"assistant\", \"content\": \"Good morning, this is your appointment scheduling system. Would you like to see the diabetes nurse?\"}]}\nWhich response will this appointment scheduling user give next?\n{\"A\": \"Accept or confirm\", \"B\": \"Reject or repair a misunderstanding\", \"C\": \"Ask for help or clarification\", \"D\": \"Other or mixed reply\"}\nReturn the single option letter."
+        }
+      ],
+      "decision_state": {
+        "conversation": [
+          {
+            "role": "assistant",
+            "content": "Good morning, this is your appointment scheduling system. Would you like to see the diabetes nurse?"
+          }
+        ]
+      },
+      "decision_question": {
+        "type": "choice",
+        "instructions": "Which response will this appointment scheduling user give next?",
+        "criteria": {
+          "A": "Accept or confirm",
+          "B": "Reject or repair a misunderstanding",
+          "C": "Ask for help or clarification",
+          "D": "Other or mixed reply"
+        }
+      }
+    },
+    {
+      "qwen_messages": [
+        {
+          "role": "user",
+          "content": "{\"conversation\": [{\"role\": \"assistant\", \"content\": \"Good morning, this is your appointment scheduling system. Would you like to see the diabetes nurse?\"}]}\nWhich response will this appointment scheduling user give next?\n{\"A\": \"Other or mixed reply\", \"B\": \"Ask for help or clarification\", \"C\": \"Reject or repair a misunderstanding\", \"D\": \"Accept or confirm\"}\nReturn the single option letter."
+        }
+      ],
+      "decision_state": {
+        "conversation": [
+          {
+            "role": "assistant",
+            "content": "Good morning, this is your appointment scheduling system. Would you like to see the diabetes nurse?"
+          }
+        ]
+      },
+      "decision_question": {
+        "type": "choice",
+        "instructions": "Which response will this appointment scheduling user give next?",
+        "criteria": {
+          "A": "Other or mixed reply",
+          "B": "Ask for help or clarification",
+          "C": "Reject or repair a misunderstanding",
+          "D": "Accept or confirm"
+        }
+      }
+    }
+  ],
+  "writer_messages": {
+    "dm": [
+      {
+        "role": "user",
+        "content": "Write only the next natural user reply. Preserve facts, allow changes supported by the conversation, and invent no private information. Intended response: Accept or confirm\n{\"conversation\": [{\"role\": \"assistant\", \"content\": \"Good morning, this is your appointment scheduling system. Would you like to see the diabetes nurse?\"}]}"
+      }
+    ],
+    "lm": [
+      {
+        "role": "user",
+        "content": "Write only the next natural user reply. Preserve facts, allow changes supported by the conversation, and invent no private information. Intended response: Accept or confirm\n{\"conversation\": [{\"role\": \"assistant\", \"content\": \"Good morning, this is your appointment scheduling system. Would you like to see the diabetes nurse?\"}]}"
+      }
+    ],
+    "text": [
+      {
+        "role": "user",
+        "content": "Write only the next natural user reply. Preserve facts, allow changes supported by the conversation, and invent no private information. Intended response: Reject or repair a misunderstanding\n{\"conversation\": [{\"role\": \"assistant\", \"content\": \"Good morning, this is your appointment scheduling system. Would you like to see the diabetes nurse?\"}]}"
+      }
+    ],
+    "direct": [
+      {
+        "role": "user",
+        "content": "Write only the next natural user reply. Preserve facts, allow changes supported by the conversation, and invent no private information. \n{\"conversation\": [{\"role\": \"assistant\", \"content\": \"Good morning, this is your appointment scheduling system. Would you like to see the diabetes nurse?\"}]}"
+      }
+    ]
+  },
+  "attribution": "Recorded exchange from the University of Edinburgh [MATCH corpus v1.0](https://groups.inf.ed.ac.uk/match/download/). We joined transcript segments by turn and labeled the speakers. The exchange and adaptations are shared under [CC BY-NC-SA 2.5](https://creativecommons.org/licenses/by-nc-sa/2.5/). Qwen3-8B generated the simulated replies."
+}

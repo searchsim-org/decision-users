@@ -4,8 +4,8 @@
 
 | Question | Available | What you can check |
 |---|---|---|
-| Reasons for ending | Averages | [Direct question](direct.md), [two choices](reasons.md), [four choices](fourways.md). No shared turn with all three scores. |
-| Predicting yes or no | Averages | [CoSQL](cosql.md), [MultiWOZ](multiwoz.md), [τ-USI](tau.md). The [generated reply](../04-variation/example.md) illustrates the writing step only. |
+| Reasons for ending | Saved scores | [Does giving reasons change the stop probability?](endings.md) |
+| Predicting yes or no | Recomputed scores | [Would the user start with a negative answer?](openings.md) |
 | Option order | Saved turns | [Both orders](../01-forecast/examples/2.md), [full counts](order.md). [MultiWOZ](repeat.md) has separate counts. |
-| Question wording | Averages | [Exact inputs apart from history](wording.py), [changes in prediction](wording.md). No paired scores for a single offer. |
-| Calibration | Averages | [Database questions](database.md), [movie recommendations](movies.md). No individual before-and-after forecast. |
+| Question wording | Saved scores | [The same offer with two questions](phrasing.md) |
+| Calibration | Saved scores | [What changed after calibration?](adjustment.md) |

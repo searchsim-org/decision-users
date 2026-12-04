@@ -1,5 +1,7 @@
 # Qwen then Qwen
 
+[A recorded rejection and four generated replies](../01-forecast/rejection.md)
+
 [Four replies from the same writer](../01-forecast/examples/11.md#generating-a-reply) · [Generated user and assistant turns](exchange.md)
 
 [Expressing a decision](README.md) · [All studies](../../README.md)

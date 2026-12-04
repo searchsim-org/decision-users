@@ -1,5 +1,7 @@
 # Qwen3-8B
 
+[Would the simulator end the conversation?](draws.md)
+
 [Stopping](README.md) · [All studies](../../README.md)
 
 System instruction below. Supply task and conversation as JSON. Disable thinking and score the two option letters.

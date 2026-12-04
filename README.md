@@ -4,7 +4,7 @@
 
 Where does a separate decision model help a simulated user? Choose a study below for its inputs, comparisons and measurements.
 
-[Browse prompts by study](prompts.md) · [Exact Qwen prompts](studies/01-forecast/qwen.md) · [Generated conversations](studies/05-realization/exchange.md) · [Browse by purpose](comparisons.md) · [Browse by dataset](datasets.md) · [Browse by model](models.md)
+[Browse prompts by study](prompts.md) · [Exact Qwen prompts](studies/01-forecast/qwen.md) · [Generated conversations](studies/07-conversations/dialogues.md) · [Browse by purpose](comparisons.md) · [Browse by dataset](datasets.md) · [Browse by model](models.md)
 
 ## Inspect the runs
 
@@ -14,9 +14,9 @@ Where does a separate decision model help a simulated user? Choose a study below
 | 2. Change the question | [Scores before and after reversing the options](studies/01-forecast/examples/2.md#predicting-the-reply) |
 | 3. Track earlier choices | [Two competing offers and the recorded selection](studies/03-memory/example.md) |
 | 4. Vary the reply | [Three answers to the same question](studies/04-variation/example.md) |
-| 5. Write the reply | [Four saved replies](studies/01-forecast/examples/5.md#generating-a-reply) · [What the assistant said next](studies/05-realization/exchange.md) |
-| 6. Decide when to stop | [Turn probabilities, thresholds and the human ending](studies/06-stopping/example.md) |
-| 7. Compare complete conversations | [Who saw what and how the assistant handled requests](studies/07-conversations/interaction.md). Aggregate results only. |
+| 5. Write the reply | [The writer accepted after the classifier chose rejection](studies/01-forecast/rejection.md) · [The effect of naming a missing detail](studies/05-realization/phone.md) · [What the assistant said next](studies/05-realization/exchange.md) |
+| 6. Decide when to stop | [When each model stopped](studies/06-stopping/sessions.md) · [Calls and rewards in two frameworks](studies/06-stopping/calls.md) |
+| 7. Compare complete conversations | [Matched conversations](studies/07-conversations/dialogues.md) · [Six generated responses to a failed search](studies/07-conversations/college.md) |
 | 8. Find likely objections | [What the candidate generator actually returned](studies/08-diagnosis/alternatives.md) |
 
 The examples illustrate individual decisions. The study pages below give the full counts.

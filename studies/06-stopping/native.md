@@ -1,5 +1,7 @@
 # UserLM-2.0
 
+[Would the simulator end the conversation?](draws.md)
+
 [Stopping](README.md) · [All studies](../../README.md)
 
 Use the task as the system message and the visible history as chat turns. Draw two continuations of at most 256 tokens. Identify the native end token. Estimate squared loss from independent draws.

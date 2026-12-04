@@ -1,5 +1,7 @@
 # Forum classifier
 
+[Did the models anticipate negative feedback?](feedback.md)
+
 [Reviewing and training assistants](README.md) · [All studies](../../README.md)
 
 Fit on forum conversations only. Apply without fitting to the assistant evaluation labels.

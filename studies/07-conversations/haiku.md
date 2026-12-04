@@ -1,5 +1,7 @@
 # Direct Haiku
 
+[How did the user respond when the first search failed?](college.md)
+
 [Task outcomes and cost](README.md) · [All studies](../../README.md)
 
 The user chooses and writes directly.

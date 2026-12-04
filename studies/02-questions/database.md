@@ -1,5 +1,7 @@
 # CoSQL calibration
 
+[What changed after calibration?](adjustment.md)
+
 [Designing the choice](README.md) · [All studies](../../README.md)
 
 46 turns from 24 database users.

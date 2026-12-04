@@ -1,5 +1,7 @@
 # Text classifier
 
+[A recorded rejection and four generated replies](rejection.md)
+
 [Exact Qwen prompts](examples/11.md#exact-qwen-prompts) · [Conversation, scores and generated replies](examples/11.md) · [Inspect any of the 1,630 inputs](examples/README.md)
 
 [Forecasting replies](README.md) · [All studies](../../README.md)

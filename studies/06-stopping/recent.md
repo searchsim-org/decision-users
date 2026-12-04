@@ -1,5 +1,7 @@
 # Recent history
 
+[Separate 4B memory comparison](sessions.md)
+
 [Stopping](README.md) · [All studies](../../README.md)
 
 At most 160 recent words.

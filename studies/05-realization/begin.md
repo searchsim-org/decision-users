@@ -1,5 +1,7 @@
 # Opening only
 
+[Did the reply give the requested area?](area.md)
+
 [Expressing a decision](README.md) · [All studies](../../README.md)
 
 Draw the opening from the two-stage classifier. Append it as a reply plan after the history and private fact.

@@ -4,6 +4,6 @@
 
 | Question | Available | What you can check |
 |---|---|---|
-| Asking for missing information | Averages | [Shared tasks](interaction.md), [fixed rate](fixed.md), [CrossWOZ](cross.md). The [episode reader](inspect_episode.py) requires an original run file. |
-| Recovering after an unsuccessful search | Averages | [Seven users, instructions, outcomes and costs](recovery.md). No public matched episodes. |
+| Asking for missing information | Generated exchanges | [How did the same task unfold with different users?](dialogues.md) |
+| Recovering after an unsuccessful search | Generated replies | [How did the user respond when the first search failed?](college.md) |
 | Holding a trained writer fixed | No result | [Specialist comparison](specialists.md). Single replies do not answer the live question. |

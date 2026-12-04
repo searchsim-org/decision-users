@@ -1,5 +1,7 @@
 # Latest exchange in pairs
 
+[Separate 4B memory comparison](sessions.md)
+
 [Stopping](README.md) · [All studies](../../README.md)
 
 Use the latest exchange under a shared input cap.

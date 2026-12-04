@@ -1,5 +1,7 @@
 # τ-USI transfer
 
+[Would the user start with a negative answer?](openings.md)
+
 [Designing the choice](README.md) · [All studies](../../README.md)
 
 439 turns. Weight tasks equally.

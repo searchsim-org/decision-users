@@ -1,5 +1,7 @@
 # Qwen without a plan
 
+[Did the reply give the requested area?](area.md)
+
 [Expressing a decision](README.md) · [All studies](../../README.md)
 
 Qwen3.5-2B gets the history and private field/value. No reply plan.

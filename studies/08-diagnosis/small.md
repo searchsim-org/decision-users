@@ -1,5 +1,7 @@
 # About 35 labels
 
+[Which replies would we inspect with fewer labels?](budgetcase.md)
+
 [Reviewing and training assistants](README.md) · [All studies](../../README.md)
 
 One labeled participant per fold for training.

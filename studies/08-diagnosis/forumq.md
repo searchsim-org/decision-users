@@ -1,5 +1,7 @@
 # Qwen3.5-4B
 
+[Did the models anticipate negative feedback?](feedback.md)
+
 [Reviewing and training assistants](README.md) · [All studies](../../README.md)
 
 Normalize next-token scores for digits 1–3. Rank by the first. Supply the preceding conversation in a separate user message.

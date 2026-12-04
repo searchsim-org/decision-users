@@ -1,5 +1,7 @@
 # How did the forecasts change after training?
 
+[When did each model stop?](sessions.md)
+
 We stopped at the first turn that met the model’s development threshold. Across 481 recorded sessions, training helped every size recognize more endings. Each also stopped early more often.
 
 | Model | Brier loss | Early | Exact | Missed |

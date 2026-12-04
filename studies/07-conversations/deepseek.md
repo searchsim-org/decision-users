@@ -1,5 +1,7 @@
 # Direct DeepSeek
 
+[How did the user respond when the first search failed?](college.md)
+
 [Task outcomes and cost](README.md) · [All studies](../../README.md)
 
 DeepSeek chooses and writes directly.

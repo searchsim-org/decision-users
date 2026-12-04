@@ -1,5 +1,7 @@
 # Recent dialogue in pairs
 
+[Separate 4B memory comparison](sessions.md)
+
 [Stopping](README.md) · [All studies](../../README.md)
 
 Supply recent conversation instead of just the last exchange.

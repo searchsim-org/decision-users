@@ -1,5 +1,7 @@
 # Recovering after an unsuccessful search
 
+[How did the user respond when the first search failed?](college.md)
+
 We compared seven users on the same ten previously examined tasks. Each had six turns to find a replacement and obtain the requested facts. Booking was excluded. A successful ending also required an explicit stop after fulfillment. Haiku interpreted replies for every user. The charges below are upper estimates for all ten episodes, including the assistant.
 
 | User | Fulfilled | Successful ending | Ended early | Turn limit | Calls | USD |

@@ -1,5 +1,7 @@
 # Which exchanges would we inspect?
 
+[A recorded rejection and four generated replies](../01-forecast/rejection.md)
+
 Sort the four public exchanges by the probability of rejection or repair. Click a turn to see what the user actually said. None of these four replies was labeled rejection or repair. They show how the scores differ. The [full evaluation](budget.md) ranks within each test fold. Its supervised detector learns rejection directly. We omit the four-class classifier here.
 
 | Model | Turn | Predicted probability | Recorded reply type |

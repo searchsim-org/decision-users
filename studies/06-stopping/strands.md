@@ -1,5 +1,7 @@
 # Strands Decider 2B
 
+[Would the simulator end the conversation?](draws.md)
+
 [Stopping](README.md) · [All studies](../../README.md)
 
 ```text

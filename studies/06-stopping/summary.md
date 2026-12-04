@@ -1,5 +1,7 @@
 # Summary plus latest exchange
 
+[Separate 4B memory comparison](sessions.md)
+
 [Stopping](README.md) · [All studies](../../README.md)
 
 Qwen3.5-2B summarizes the older turns. Keep the latest exchange separately. The recent-history fitted classifier ranks 31 pairs correctly. Summary instruction:

@@ -1,5 +1,7 @@
 # Strands 2B
 
+[Did the models anticipate negative feedback?](feedback.md)
+
 [Reviewing and training assistants](README.md) · [All studies](../../README.md)
 
 Use the released choice head and rank by negative probability.

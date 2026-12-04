@@ -1,5 +1,7 @@
 # All training callers
 
+[How much did four training participants tell us?](limited.md)
+
 [Forecasting replies](README.md) · [All studies](../../README.md)
 
 Use every available training participant, restricting training to offer responses.

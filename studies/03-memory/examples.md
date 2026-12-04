@@ -4,8 +4,8 @@
 
 | Question | Available | What you can check |
 |---|---|---|
-| Returning to an earlier choice | Recompute | [Frames](trips.md). Compare the scores for a previously discussed option. |
+| Returning to an earlier choice | Recomputed scores | [A user returned to the third most recent trip](return.md) |
 | Choosing between offers | Recorded choice | [Bargaining options and recorded choice](example.md), [replay](replay.py). |
-| Repeating information | Recompute | [MultiWOZ](disclosure.md). Check whether a user supplied a requested detail again. |
-| Changing a requirement | Averages | [Revision and recovery](revision.md). No paired rollout with the replacement value. |
-| Correcting an instruction | Recompute | [PRESTO](presto.md). Compare a correction with a turn where the user continued. |
+| Repeating information | Recomputed scores | [The user had already given the travel day](day.md) |
+| Changing a requirement | Saved scores | [When the user changed a requirement](choice.md) |
+| Correcting an instruction | Recomputed scores | [Which turn contained a correction?](correction.md) |

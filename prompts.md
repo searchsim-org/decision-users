@@ -26,7 +26,7 @@ The MATCH examples include complete messages, both option orders and saved outpu
 
 ## 3. [Remembering preferences](studies/03-memory/README.md)
 
-[Bargaining features and replay](studies/03-memory/replay.py) · [Recorded selection](studies/03-memory/example.md). The other memory pages summarize results.
+[Bargaining features and replay](studies/03-memory/replay.py) · [Recorded selection](studies/03-memory/example.md). [Memory examples and replay scripts](studies/03-memory/examples.md).
 
 ## 4. [Variation across replies](studies/04-variation/README.md)
 
@@ -72,7 +72,7 @@ The MATCH examples include complete messages, both option orders and saved outpu
 
 ## 7. [Task outcomes and cost](studies/07-conversations/README.md)
 
-[What each component sees](studies/07-conversations/interaction.md). The full live transcripts stay private.
+[What each component sees](studies/07-conversations/interaction.md). [Screened exchanges](studies/07-conversations/dialogues.md) · [Recovery instructions](studies/07-conversations/recovery.md).
 
 - [Direct DeepSeek](studies/07-conversations/deepseek.md)
 - [Direct Qwen](studies/07-conversations/directuser.md)
