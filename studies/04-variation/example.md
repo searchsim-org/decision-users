@@ -17,3 +17,5 @@ The writer received the system instruction on the [direct reply page](free.md). 
 ~~~text
 Reply plan: Begin with an explicit negative marker such as No. Then continue naturally.
 ~~~
+
+[Exact writer instructions and message order](writer.py). The direct condition omits the plan. The other conditions use the same history and question.

@@ -1,5 +1,7 @@
 # Forecasting replies
 
+[Examples by question](examples.md)
+
 [Exact Qwen prompts](examples/11.md#exact-qwen-prompts) · [Conversation, scores and generated replies](examples/11.md) · [Inspect any of the 1,630 inputs](examples/README.md)
 
 [All studies](../../README.md)

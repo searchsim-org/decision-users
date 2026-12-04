@@ -1,5 +1,7 @@
 # Variation across replies
 
+[Examples by question](examples.md)
+
 [The same question with three generated replies](example.md)
 
 [All studies](../../README.md)

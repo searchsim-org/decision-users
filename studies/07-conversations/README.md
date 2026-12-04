@@ -1,5 +1,7 @@
 # Task outcomes and cost
 
+[Examples by question](examples.md)
+
 [Inputs, instructions and outcomes for the 60-goal comparison](interaction.md)
 
 [All studies](../../README.md)

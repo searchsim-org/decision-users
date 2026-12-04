@@ -27,8 +27,9 @@ Jev selected a request 79 times. The reader recognized a request in the right do
 | Jev | 7 | 4 | 1 |
 | Microsoft | 6 | 3 | 2 |
 | Strands | 8 | 6 | 1 |
+| [Fixed request rate](fixed.md) | 7 | 3 | — |
 
-Each denominator is 60. The direct user’s ending comes from the reader. Where a plan exists we also require agreement with the selected ending. The original live transcripts remain private. The [public generated exchange](../05-realization/exchange.md) comes from a separate replay.
+The dash means the interruption count is omitted. All assigned goals count, including incomplete conversations. Each denominator is 60. The direct user’s ending comes from the reader. Where a plan exists we also require agreement with the selected ending. The original live transcripts remain private. The [public generated exchange](../05-realization/exchange.md) comes from a separate replay.
 
 ## Inspect an archived episode locally
 

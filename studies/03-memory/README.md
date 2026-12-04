@@ -1,5 +1,7 @@
 # Remembering preferences
 
+[Examples by question](examples.md)
+
 [A recorded choice between two offers](example.md)
 
 [All studies](../../README.md)

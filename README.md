@@ -1,5 +1,7 @@
 # Decision models for conversational user simulation
 
+[Examples and available outputs for every question](examples.md)
+
 Where does a separate decision model help a simulated user? Choose a study below for its inputs, comparisons and measurements.
 
 [Browse prompts by study](prompts.md) · [Exact Qwen prompts](studies/01-forecast/qwen.md) · [Generated conversations](studies/05-realization/exchange.md) · [Browse by purpose](comparisons.md) · [Browse by dataset](datasets.md) · [Browse by model](models.md)

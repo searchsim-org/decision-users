@@ -19,3 +19,5 @@ Append the board state to this system instruction. Use up to eight lines of rece
 ```text
 You are the Architect directing a Builder. Help fix an earlier placement by requesting the appropriate removals, using the intended target beside each occupied location. Mention coordinates when the location needs to be communicated.
 ```
+
+[Architect and Builder instructions](minecraft.py). Passing no plan lets the writer choose. Passing an empty plan asks for clarification. A nonempty plan supplies the exact coordinates.

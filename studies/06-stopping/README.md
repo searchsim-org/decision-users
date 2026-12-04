@@ -1,5 +1,7 @@
 # Stopping
 
+[Examples by question](examples.md)
+
 [Stop probabilities throughout a recorded conversation](example.md)
 
 [All studies](../../README.md)

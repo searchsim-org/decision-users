@@ -1,5 +1,7 @@
 # Designing the choice
 
+[Examples by question](examples.md)
+
 [Both option orders and their scores on the same exchange](../01-forecast/examples/2.md#predicting-the-reply)
 
 [All studies](../../README.md)

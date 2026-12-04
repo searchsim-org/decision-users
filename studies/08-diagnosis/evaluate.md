@@ -28,3 +28,5 @@ Keep test users out of training. Train the binary classifier on one offer size a
 Training on four options alone supplied no positive class. The aggregate file retains the frozen predictions’ errors for that rotation separately. Rotation keys 0, 1 and 2 denote training on one, two and four options respectively.
 
 All predictions use recorded histories. Lower objection rates can reflect the opportunity to choose among alternatives. They do not establish satisfaction. Comparing different live assistants against human ratings remains a separate question.
+
+[Inspect all nine strategies before averaging over confirmation styles](rates.md).

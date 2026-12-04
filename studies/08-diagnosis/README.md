@@ -1,5 +1,7 @@
 # Reviewing and training assistants
 
+[Examples by question](examples.md)
+
 [Generated candidates, copied labels and inspection results](alternatives.md)
 
 [All studies](../../README.md)

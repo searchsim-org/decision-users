@@ -1,5 +1,7 @@
 # Prompts and model inputs
 
+[Examples and available outputs for every question](examples.md)
+
 [All studies](README.md) · [Recorded and generated examples](studies/01-forecast/examples/)
 
 The MATCH examples include complete messages, both option orders and saved outputs. Elsewhere the linked instructions describe what was sent with each conversation. A template omits the case-specific data. Classifiers and rules have no language prompt.
