@@ -2,7 +2,7 @@
 
 [Reviewing and training assistants](README.md) · [All studies](../../README.md)
 
-Use the held-out objection probability from the [text classifier](../01-forecast/classifier.md). No generation.
+Use the held-out objection probability from the [binary text classifier](strategy-binary.md). No generation.
 
 **Cases found at 84 / 165 / 328 inspections** 58 / 109 / 184
 

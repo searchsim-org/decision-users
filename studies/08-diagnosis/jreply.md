@@ -13,3 +13,5 @@ Consider the actual appointment proposal and any expressed preferences. For each
 **Cases found at 84 / 165 / 328 inspections** 29 / 47 / 88
 
 MATCH has 329 rejections or repairs among 1,630 proposals. Within each held-out participant fold, rank by objection score and inspect the top 5%, 10% or 20%, rounding up. Keep the assigned budgets even when alternatives cannot be scored. [Aggregate results](results.json).
+
+Among the 1,471 complete sets, callers began 244 replies with “no.” Only 54 of those sets offered that opening. This checks wording only. People can object in other words.

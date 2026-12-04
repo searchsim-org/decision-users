@@ -74,6 +74,10 @@
 - [Haiku with rules](studies/07-conversations/hybridhaiku.md)
 - [DeepSeek with rules](studies/07-conversations/hybriddeep.md)
 
+## Assistant strategies
+
+- [Recorded callers, both frozen predictors and the binary classifier](studies/08-diagnosis/evaluate.md)
+
 ## Inspection
 
 - [Read a direct reply](studies/08-diagnosis/reader.md)

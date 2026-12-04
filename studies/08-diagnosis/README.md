@@ -2,7 +2,7 @@
 
 [All studies](../../README.md)
 
-Rank exchanges for inspection. Assistant ranking and clarification training remain research questions.
+Find objections and compare how frequently they occur under different assistant strategies.
 
 [Aggregate analysis](evidence.md)
 
@@ -20,5 +20,5 @@ Rank exchanges for inspection. Assistant ranking and clarification training rema
 - [Qwen3.5-4B](forumq.md)
 - [Strands 2B](forums.md)
 - [Forum classifier](forumtext.md)
-- [Comparing assistants](evaluate.md)
+- [Comparing assistant strategies](evaluate.md)
 - [Teaching clarification](train.md)

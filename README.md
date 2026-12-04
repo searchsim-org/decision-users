@@ -19,7 +19,7 @@ Where does a separate decision model help a simulated user? Choose a study below
 
 ## Using simulated conversations
 
-- [8. Reviewing and training assistants](studies/08-diagnosis/) — Rank exchanges for inspection. Assistant ranking and clarification training remain research questions.
+- [8. Reviewing and training assistants](studies/08-diagnosis/) — Find objections and [compare assistant strategies](studies/08-diagnosis/evaluate.md). Ranking different assistants and teaching clarification remain research questions.
 
 ## Working with the results
 
